@@ -87,3 +87,12 @@ class Settings {
 }
 
 window.Settings = Settings;
+
+window.applyThemePreference = function(themePreference) {
+    const root = document.documentElement;
+    if (themePreference === 'light' || themePreference === 'dark') {
+        root.dataset.theme = themePreference;
+    } else {
+        root.removeAttribute('data-theme');
+    }
+};

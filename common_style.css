@@ -1,33 +1,189 @@
+:root {
+    color-scheme: light;
+
+    --primary-color: #4183d0;
+    --primary-rgb: 65, 131, 208;
+    --primary-contrast-color: var(--color-white);
+    --primary-background: var(--color-white);
+    --primary-background-rgb: 255, 255, 255;
+    --secondary-color: #0582f1;
+    --course-card: #4a90e2;
+    --course-card-contrast-color: var(--color-white);
+    --error-color: #d23a3a;
+    --text-color: #4b4b4b;
+    --border-color: #888;
+    --neutral-text: #333;
+    --light-border-color: #e5e5e5;
+    --card-background: var(--light-border-color);
+    --selected-background: #cbdefe;
+    --panel-background: #f9f9f9;
+    --locked-color: var(--border-color);
+    --locked-contrast-color: var(--color-white);
+    --success-contrast-color: var(--color-white);
+    --speech-bubble-border: var(--neutral-text);
+    --page-background: #eef2f5;
+    --color-white: #fff;
+    --color-black: #000;
+    --color-black-rgb: 0, 0, 0;
+    --color-neutral-50: #f8faff;
+    --color-neutral-100: #f3f6fb;
+    --color-neutral-150: #f0f0f0;
+    --color-neutral-200: #eee;
+    --color-neutral-300: #ddd;
+    --color-neutral-400: #ccc;
+    --color-neutral-500: #a0a0a0;
+    --color-neutral-700: #777;
+    --color-neutral-800: #666;
+    --color-neutral-850: #555;
+    --color-neutral-900: #444;
+    --color-disabled-text: #afafaf;
+    --color-success: #4caf50;
+    --color-success-bright-rgb: 88, 204, 2;
+    --color-soft-blue: #ddf4ff;
+    --color-soft-blue-border: #84d8ff;
+    --color-soft-red: #ffdfe0;
+    --color-blue-light: #8ab6d6;
+    --color-blue-medium: #3a7ed0;
+    --color-blue-dark: #1a4a7a;
+    --color-info: #3498db;
+    --color-info-rgb: 52, 152, 219;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root:not([data-theme]) {
+        color-scheme: dark;
+
+        --primary-color: #79b7ff;
+        --primary-rgb: 121, 183, 255;
+        --primary-contrast-color: #10243a;
+        --primary-background: #1a1f25;
+        --primary-background-rgb: 26, 31, 37;
+        --secondary-color: #69b2ff;
+        --course-card: #83b9f4;
+        --course-card-contrast-color: #14263a;
+        --error-color: #ff8585;
+        --text-color: #d8dee6;
+        --border-color: #56616d;
+        --neutral-text: #dce3eb;
+        --light-border-color: #343d47;
+        --card-background: #252c34;
+        --selected-background: #253a50;
+        --panel-background: #20262d;
+        --locked-color: #68737f;
+        --success-contrast-color: #14231a;
+        --speech-bubble-border: #65717e;
+        --page-background: #12161a;
+        --color-neutral-50: #171c22;
+        --color-neutral-100: #1c2229;
+        --color-neutral-150: #252c34;
+        --color-neutral-200: #343c46;
+        --color-neutral-300: #404a56;
+        --color-neutral-400: #596572;
+        --color-neutral-500: #778390;
+        --color-neutral-700: #a3aeba;
+        --color-neutral-800: #bac4ce;
+        --color-neutral-850: #d0d7df;
+        --color-neutral-900: #e1e6eb;
+        --color-disabled-text: #87929e;
+        --color-success: #72cf93;
+        --color-success-bright-rgb: 114, 207, 147;
+        --color-soft-blue: #22384a;
+        --color-soft-blue-border: #3b728e;
+        --color-soft-red: #482c32;
+        --color-blue-light: #83bdf0;
+        --color-blue-medium: #81b6f0;
+        --color-blue-dark: #a7cff7;
+        --color-info: #77b9f3;
+        --color-info-rgb: 119, 185, 243;
+    }
+}
+
+:root[data-theme="dark"] {
+    color-scheme: dark;
+
+    --primary-color: #79b7ff;
+    --primary-rgb: 121, 183, 255;
+    --primary-contrast-color: #10243a;
+    --primary-background: #1a1f25;
+    --primary-background-rgb: 26, 31, 37;
+    --secondary-color: #69b2ff;
+    --course-card: #83b9f4;
+    --course-card-contrast-color: #14263a;
+    --error-color: #ff8585;
+    --text-color: #d8dee6;
+    --border-color: #56616d;
+    --neutral-text: #dce3eb;
+    --light-border-color: #343d47;
+    --card-background: #252c34;
+    --selected-background: #253a50;
+    --panel-background: #20262d;
+    --locked-color: #68737f;
+    --success-contrast-color: #14231a;
+    --speech-bubble-border: #65717e;
+    --page-background: #12161a;
+    --color-neutral-50: #171c22;
+    --color-neutral-100: #1c2229;
+    --color-neutral-150: #252c34;
+    --color-neutral-200: #343c46;
+    --color-neutral-300: #404a56;
+    --color-neutral-400: #596572;
+    --color-neutral-500: #778390;
+    --color-neutral-700: #a3aeba;
+    --color-neutral-800: #bac4ce;
+    --color-neutral-850: #d0d7df;
+    --color-neutral-900: #e1e6eb;
+    --color-disabled-text: #87929e;
+    --color-success: #72cf93;
+    --color-success-bright-rgb: 114, 207, 147;
+    --color-soft-blue: #22384a;
+    --color-soft-blue-border: #3b728e;
+    --color-soft-red: #482c32;
+    --color-blue-light: #83bdf0;
+    --color-blue-medium: #81b6f0;
+    --color-blue-dark: #a7cff7;
+    --color-info: #77b9f3;
+    --color-info-rgb: 119, 185, 243;
+}
+
+:root[data-theme="light"] {
+    color-scheme: light;
+}
+
+body {
+    color: var(--text-color);
+    background-color: var(--page-background);
+}
+
 .step-nav {
     position: sticky;
     top: 0;
     z-index: 1000;
     display: flex;
     justify-content: center;
-    background: rgb(255 255 255 / 90%);
+    background: rgb(var(--primary-background-rgb), 0.9);
     backdrop-filter: blur(5px);
     padding: 10px;
-    border-bottom: 1px solid #eee;
+    border-bottom: 1px solid var(--color-neutral-200);
 }
 
 .nav-item {
     text-decoration: none;
-    color: #ccc;
+    color: var(--color-neutral-400);
     font-size: 24px;
     padding: 0 15px;
     transition: color 0.3s;
 }
 
 .nav-item.active {
-    color: #3498db;
+    color: var(--color-info);
 }
 
 .settings-select {
     left: 20px;
     padding: 5px 10px;
     border-radius: 5px;
-    border: 1px solid #ccc;
-    background: white;
+    border: 1px solid var(--color-neutral-400);
+    background: var(--primary-background);
     cursor: pointer;
     font-family: inherit;
 }
@@ -52,7 +208,7 @@
 
 .action-link {
     padding: 5px;
-    background-color: #efefef;
+    background-color: var(--color-neutral-150);
     border-radius: 5px;
 }
 
@@ -71,7 +227,7 @@
     left: 66px;
     border-width: 20px 20px 0 0;
     border-style: solid;
-    border-color: #fff transparent transparent;
+    border-color: var(--primary-background) transparent transparent;
 }
 
 #speech-bubble::before {
@@ -81,7 +237,7 @@
     left: 65px;
     border-width: 21px 21px 0 0;
     border-style: solid;
-    border-color: #333 transparent transparent;
+    border-color: var(--speech-bubble-border) transparent transparent;
 }
 
 #narrator-container {
@@ -135,8 +291,8 @@
     left: 20px;
     min-width: 300px;
     max-width: 450px;
-    background: #fff;
-    border: 2px solid #333;
+    background: var(--primary-background);
+    border: 2px solid var(--speech-bubble-border);
     border-radius: 15px;
     padding: 15px;
     pointer-events: all;
@@ -189,9 +345,9 @@
 }
 
 @keyframes bubble-glow {
-    0%   { box-shadow: 0 0 0 0 rgb(52 152 219 / 70%); }
-    70%  { box-shadow: 0 0 0 10px rgb(52 152 219 / 0%); }
-    100% { box-shadow: 0 0 0 0 rgb(52 152 219 / 0%); }
+    0%   { box-shadow: 0 0 0 0 rgb(var(--color-info-rgb), 0.7); }
+    70%  { box-shadow: 0 0 0 10px rgb(var(--color-info-rgb), 0); }
+    100% { box-shadow: 0 0 0 0 rgb(var(--color-info-rgb), 0); }
 }
 
 #narrator-svg {

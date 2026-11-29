@@ -1,8 +1,8 @@
-d4f5bf2e9ddcf564d23596d8298d1cf6 src\course.template.html
-ddbba8e4f0c05750f26bc95b67b6874a js\common.js
+c603eda69668ec562a13c7e8ff1e06a3 src\course.template.html
+42e916f554dd1a55439663e2bee99f1c js\common.js
 ba4928cf3b0830165b94c3f622fea2ca js\i18n.js
-700876947de21f7f8c620207522a82bf js\settings.js
-5c75e13eb974a01d8adaea9a655054f2 js\locales.js
+3445be42c00b81cf064ddbf22ae53e45 js\settings.js
+5ae663cfeb3cc3b24280743a4d74779a js\locales.js
 17454de0e460b622e4064b175a86b218 course.ar1/manifest.js
 561bf8060a26cf380493b8df077ed77f course.ar1/locales.js
 3409659770912b03c52fb900edb62e30 course.ar1/lessons.js

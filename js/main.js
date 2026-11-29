@@ -9,6 +9,7 @@
 /* global initNarrator, getRandomNarrator, toggleBubble, setNarratorEmotion, narratorNeutralEmotion */ // eslint-disable-line no-unused-vars
 /* global updateFavicon, startAppAuth, langDirection, I18nManager, Settings */ // eslint-disable-line no-unused-vars
 /* global updateCharacterBubble, isUserLoggedIn, syncManager, hideNarrator, parseMarkdown */ // eslint-disable-line no-unused-vars
+/* global applyThemePreference */ // eslint-disable-line no-unused-vars
 
 window.html_code_ver = html_code_ver;
 // First, report the components versions
@@ -21,8 +22,10 @@ const userLangDefault = urlParams.get('userLang') || '';
 const settings = new Settings(
     {
       "userInterfaceLanguage": {"default": "en"},
+      "nightTheme":            {"default": "system"},
     }
 );
+applyThemePreference(settings.getNightTheme());
 
 var userLang = settings.getUserInterfaceLanguage();
 if (userLangDefault) userLang = userLangDefault;

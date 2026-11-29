@@ -9,6 +9,7 @@
 /* global I18nManager, Settings, parseMarkdown, initNarrator, getRandomNarrator */  // eslint-disable-line no-unused-vars
 /* global updateFavicon, toggleBubble */ // eslint-disable-line no-unused-vars
 /* global updateCharacterBubble, setNarratorEmotion, narratorSmileEmotion, narratorNeutralEmotion */  // eslint-disable-line no-unused-vars
+/* global applyThemePreference */ // eslint-disable-line no-unused-vars
 
 console.log('engine_ver='+engine_ver);
 /* SPECIAL TREAMENT FOR LINTER ONLY: */
@@ -17,8 +18,10 @@ window.app_version = app_version;
 /* --------------------------------- */
 
 const settings = new Settings({
-    "userInterfaceLanguage": {"default": "en"}
+    "userInterfaceLanguage": {"default": "en"},
+    "nightTheme": {"default": "system"}
 });
+applyThemePreference(settings.getNightTheme());
 
 const i18n = new I18nManager(locales);
 const userLang = settings.getUserInterfaceLanguage();

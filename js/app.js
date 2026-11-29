@@ -9,6 +9,7 @@
 /* global initNarrator, getRandomNarrator, toggleBubble, setNarratorEmotion, narratorNeutralEmotion */ // eslint-disable-line no-unused-vars
 /* global updateFavicon, startAppAuth, langDirection, I18nManager, Settings */ // eslint-disable-line no-unused-vars
 /* global updateCharacterBubble, isUserLoggedIn, syncManager, hideNarrator, parseMarkdown */ // eslint-disable-line no-unused-vars
+/* global applyThemePreference */ // eslint-disable-line no-unused-vars
 
 // First, report the components versions
 console.log('app_version='+app_version);
@@ -53,6 +54,7 @@ document.getElementById('versions-info').innerHTML =
 const settings = new Settings(
     {
       "userInterfaceLanguage": {"default": "en"},
+      "nightTheme":            {"default": "system"},
       "gameDifficulty":        {"default": "easy"},
       "hideWellLearned":       {"default": 0, "type": "int"},
       "showTranscription":     {"default": 0, "type": "int"},
@@ -63,6 +65,7 @@ const settings = new Settings(
       "forceCloudSync":        {"default": 0, "type": "int", "trackChanges": false}
     }
 );
+applyThemePreference(settings.getNightTheme());
 
 // Global flag for special "final" game
 let finalGameForTopic = '';
@@ -135,6 +138,54 @@ if (course_locales) {
 
 const i18n = new I18nManager(locales);
 i18n.setLanguage(userLang);
+
+const systemThemeQuery = window.matchMedia('(prefers-color-scheme: dark)');
+const nightThemeToggleElm = document.getElementById('night-theme-toggle');
+const themeMoonIcon = document.getElementById('theme-moon-icon');
+const themeSunIcon = document.getElementById('theme-sun-icon');
+const themeMenuLabel = document.getElementById('theme-menu-label');
+
+function nightThemeIsEnabled() {
+    const preference = settings.getNightTheme();
+    return preference === 'dark' || (preference === 'system' && systemThemeQuery.matches);
+}
+
+function syncNightThemeControls() {
+    applyThemePreference(settings.getNightTheme());
+    const isNightThemeEnabled = nightThemeIsEnabled();
+    nightThemeToggleElm.checked = isNightThemeEnabled;
+    themeMoonIcon.classList.toggle('hidden', isNightThemeEnabled);
+    themeSunIcon.classList.toggle('hidden', !isNightThemeEnabled);
+    themeMenuLabel.textContent = i18n.t(isNightThemeEnabled ? 'menu|day-theme' : 'menu|night-theme');
+}
+
+function saveNightTheme(preference) {
+    settings.setNightTheme(preference);
+    settings.markAsChanged();
+    syncNightThemeControls();
+}
+
+window.toggleNightThemeFromMenu = function() {
+    saveNightTheme(nightThemeIsEnabled() ? 'light' : 'dark');
+    closeQuickSettings();
+};
+
+window.toggleNightThemeFromSwitch = function() {
+    saveNightTheme(nightThemeToggleElm.checked ? 'dark' : 'light');
+};
+
+syncNightThemeControls();
+
+const onSystemThemeChange = () => {
+    if (settings.getNightTheme() === 'system') {
+        syncNightThemeControls();
+    }
+};
+if (typeof systemThemeQuery.addEventListener === 'function') {
+    systemThemeQuery.addEventListener('change', onSystemThemeChange);
+} else {
+    systemThemeQuery.addListener(onSystemThemeChange);
+}
 
 // init speaking engine
 const courseTargetLanguage = manifest.target_language;
@@ -3126,7 +3177,10 @@ function packProgressData() {
         "created_timestamp": timestamp,
         "created_at": localStorage.getItem('vox_libera_created_at') || today,
         "updated_at": latestLocalUpdateTs || today,
-        "user_settings": { "interface_lang": userLang },
+        "user_settings": {
+            "interface_lang": userLang,
+            "night_theme": settings.getNightTheme()
+        },
         "courses": courses_settings
     };
 
@@ -3202,6 +3256,10 @@ function unpackProgressData(data) {
     const previousScreenId = settings.getCurrentScreenId();
 
     settings.setUserInterfaceLanguage(data["user_settings"]["interface_lang"]);
+    const importedNightTheme = data["user_settings"]["night_theme"];
+    if (importedNightTheme === 'system' || importedNightTheme === 'light' || importedNightTheme === 'dark') {
+        settings.setNightTheme(importedNightTheme);
+    }
     const course_data = data["courses"][manifest.metadata.title];
     settings.setCurrentTopic(     course_data["current_topic"]);
     settings.setCurrentScreenId(  course_data["current_exercise"]);
@@ -3213,6 +3271,7 @@ function unpackProgressData(data) {
     settings.setWordStats(wordStats);
     settings.markAsChanged();
     settings.enableChangedFlag();
+    syncNightThemeControls();
 
     const shouldRefresh = previousTopic !== settings.getCurrentTopic() || previousScreenId !== settings.getCurrentScreenId();
     if (shouldRefresh) {

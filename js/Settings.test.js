@@ -122,4 +122,19 @@ describe('Settings', () => {
     expect(s.getForceCloudSync()).toBe(1);
     expect(Number(s.getProgressUpdatedTime()) || 0).toBe(before);
   });
+
+  it('persists theme preference and lets CSS follow the system when selected', () => {
+    const settings = new window.Settings({ nightTheme: { default: 'system' } });
+
+    expect(settings.getNightTheme()).toBe('system');
+    settings.setNightTheme('dark');
+    expect(window.localStorage.getItem('vox_libera_setting_nightTheme')).toBe('dark');
+
+    window.applyThemePreference(settings.getNightTheme());
+    expect(document.documentElement.dataset.theme).toBe('dark');
+
+    settings.setNightTheme('system');
+    window.applyThemePreference(settings.getNightTheme());
+    expect(document.documentElement.hasAttribute('data-theme')).toBe(false);
+  });
 });

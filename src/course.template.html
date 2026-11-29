@@ -36,6 +36,15 @@
                 </svg>
                 <span data-i18n="menu|speak">Sound</span>
               </button>
+              <button type="button" class="menu-popup-item" onclick="toggleNightThemeFromMenu()">
+                <svg id="theme-moon-icon" class="emoji-icon" aria-hidden="true">
+                  <use href="#lucide-moon"></use>
+                </svg>
+                <svg id="theme-sun-icon" class="emoji-icon hidden" aria-hidden="true">
+                  <use href="#lucide-sun"></use>
+                </svg>
+                <span id="theme-menu-label" data-i18n="menu|night-theme">Night theme</span>
+              </button>
               <button type="button" class="menu-popup-item" onclick="changeZoom(-0.1)" aria-label="Reduce text size" aria-expanded="false">
                 <svg class="emoji-icon" aria-hidden="true">
                   <use href="#lucide-text-smaller"></use>
@@ -203,6 +212,14 @@
           <span data-i18n="menu|show-trans-toggle">Transcription</span>
           <label class="switch">
               <input type="checkbox" id="show-trans-toggle" onchange="toggleTranscription()">
+              <span class="slider round"></span>
+          </label>
+        </div>
+
+        <div class="setting-item">
+          <span id="night-theme-label" data-i18n="menu|night-theme">Night theme</span>
+          <label class="switch">
+              <input type="checkbox" id="night-theme-toggle" aria-labelledby="night-theme-label" onchange="toggleNightThemeFromSwitch()">
               <span class="slider round"></span>
           </label>
         </div>
