@@ -1515,6 +1515,62 @@ function checkTopicSuccess(data) {
     return 1;
 }
 
+function getTopicWinSummary(acc) {
+    let suggestion = '';
+    let extra_action = null;
+    // Get topic statistics
+    const topicId = settings.getCurrentTopic();
+    const data = getTopicStats(topicId);
+    const excerciseAccuracy = i18n.t('modal_results|excercise_accuracy');
+    const wordsAccuracy = i18n.t('modal_results|words_accuracy');
+    const sentAccuracy = i18n.t('modal_results|sent_accuracy');
+
+    // suggest check/uncheck "completed" state in case it does not match the current state
+    const currentTopicState = getTopicState(topicId);
+    const topicSuccess = checkTopicSuccess(data);
+    if (topicSuccess && ! currentTopicState) {
+        suggestion = i18n.t('main|mark-completed');
+        extra_action = function() {setTopicState(topicId, 1); setTimeout( () => {showWin(acc);}, 300) };
+    }
+    if (! topicSuccess && currentTopicState) {
+        suggestion = i18n.t('main|mark-incompleted');
+        extra_action = function() {setTopicState(topicId, 0); setTimeout( () => {showWin(acc);}, 300) };
+    }
+    console.log(`Suggested action for topic ${topicId} "${suggestion}"`);
+    if (suggestion) {
+        const recommended = i18n.t('main|recommended-action');
+        suggestion = `\n### ##text-center## ${recommended}\n##bubble-buttons-no-margin## [${suggestion}](#suggestion)`;
+    }
+
+    // skip sentences info on zero sentencesCount
+    // get graded class name 'stat-value ...' for words/sentences
+    const wordsClasses = gradedStatDisplayClass(data.wordsSuccess);
+    const sentsClasses = gradedStatDisplayClass(data.sentencesSuccess);
+    const sent_info = data.sentencesCount ? `\n##text-center## ${sentAccuracy} ##${sentsClasses}## ${Math.round(data.sentencesSuccess)}%` : '';
+    const topic_stats_info = `##text-center## ${wordsAccuracy} ##${wordsClasses}## ${Math.round(data.wordsSuccess)}% ${sent_info} ${suggestion}`;
+
+    // Calculate the success rate
+    let category = acc >= 90 ? 'perfect' : (acc >= 60 ? 'good' : 'tryAgain');
+
+    // Text summary on completed round (according to reached grade)
+    let quotes = manifest.feedback[category];
+    // For a variety take random phrase
+    let pick = quotes[Math.floor(Math.random() * quotes.length)];
+    const user_lang_feedback = i18n_ct(pick[0]);
+    // generate round recommendation message
+    const tipText = getRoundRecommendation();
+
+    const mainText = `##text-center## '''${pick[1]}'''
+##text-center## ${pick[2]} — ${user_lang_feedback}
+
+### ##text-center## ${excerciseAccuracy} ${acc}%
+${topic_stats_info}
+
+### ##text-center## 💡${tipText[0]}💡
+##text-center## ${tipText[1]}`;
+    return { mainText, suggestion, extra_action };
+}
+
 // Show completion summary per round
 // @param acc: accuracy in this round
 function showWin(acc) {
@@ -1541,57 +1597,12 @@ function showWin(acc) {
     if (typeof (acc) === 'string') {
         mainText = acc;
     } else {
-        // Get topic statistics
-        const topicId = settings.getCurrentTopic();
-        const data = getTopicStats(topicId);
-        const excerciseAccuracy = i18n.t('modal_results|excercise_accuracy');
-        const wordsAccuracy = i18n.t('modal_results|words_accuracy');
-        const sentAccuracy = i18n.t('modal_results|sent_accuracy');
-
-        // suggest check/uncheck "completed" state in case it does not match the current state
-        const currentTopicState = getTopicState(topicId);
-        const topicSuccess = checkTopicSuccess(data);
-        if (topicSuccess && ! currentTopicState) {
-            suggestion = i18n.t('main|mark-completed');
-            extra_action = function() {setTopicState(topicId, 1); setTimeout( () => {showWin(acc);}, 300) };
-        }
-        if (! topicSuccess && currentTopicState) {
-            suggestion = i18n.t('main|mark-incompleted');
-            extra_action = function() {setTopicState(topicId, 0); setTimeout( () => {showWin(acc);}, 300) };
-        }
-        console.log(`Suggested action for topic ${topicId} "${suggestion}"`);
-        if (suggestion) {
-            const recommended = i18n.t('main|recommended-action');
-            suggestion = `\n### ##text-center## ${recommended}\n##bubble-buttons-no-margin## [${suggestion}](#suggestion)`;
-        }
-
-        // skip sentences info on zero sentencesCount
-        // get graded class name 'stat-value ...' for words/sentences
-        const wordsClasses = gradedStatDisplayClass(data.wordsSuccess);
-        const sentsClasses = gradedStatDisplayClass(data.sentencesSuccess);
-        const sent_info = data.sentencesCount ? `\n##text-center## ${sentAccuracy} ##${sentsClasses}## ${Math.round(data.sentencesSuccess)}%` : '';
-        const topic_stats_info = `##text-center## ${wordsAccuracy} ##${wordsClasses}## ${Math.round(data.wordsSuccess)}% ${sent_info} ${suggestion}`;
-
-        // Calculate the success rate
-        let category = acc >= 90 ? 'perfect' : (acc >= 60 ? 'good' : 'tryAgain');
-
-        // Text summary on completed round (according to reached grade)
-        let quotes = manifest.feedback[category];
-        // For a variety take random phrase
-        let pick = quotes[Math.floor(Math.random() * quotes.length)];
-        const user_lang_feedback = i18n_ct(pick[0]);
-        // generate round recommendation message
-        const tipText = getRoundRecommendation();
-
-        mainText = `##text-center## '''${pick[1]}'''
-##text-center## ${pick[2]} — ${user_lang_feedback}
-
-### ##text-center## ${excerciseAccuracy} ${acc}%
-${topic_stats_info}
-
-### ##text-center## 💡${tipText[0]}💡
-##text-center## ${tipText[1]}`;
+        const summary = getTopicWinSummary(acc);
+        mainText = summary.mainText;
+        suggestion = summary.suggestion;
+        extra_action = summary.extra_action;
     }
+
     // message in Markdown format, including two buttons
     const repeatPrompt = i18n.t('main|sum-repeat');
     const nextPrompt = i18n.t('main|sum-next');
@@ -1651,12 +1662,13 @@ function getRoundRecommendation() {
 // ------------------------------------------ avoid repetitive questions
 
 /*
- * Save last chosen target string and last quiz answer position
- * When next random selection hits the same string or position - use alternative
+ * Save the last chosen target string and keep quiz answer-position state
+ * separate from set-selection positions.
  */
 
 var lastStr = null;
 var lastPos = -1;
+let lastQuizAnswerPos = -1;
 
 // from the range [0..maxval] return two different random values
 function getTwoUniqueIndices(maxVal) {
@@ -1792,11 +1804,13 @@ function generateDistractors(correct, all, totalChoices) {
     // shuffle and take out of them (totalChoices-1) answers
 
     choices = shuffle(choices.concat(filtered));
-    if (lastPos >= 0 && lastPos < choices.length && choices[lastPos][1] == correct[1]) {
-      const newPos = (lastPos+1) % choices.length;
-      [choices[lastPos], choices[newPos]] = [choices[newPos], choices[lastPos]];
-      lastPos = newPos;
+    let correctPosition = choices.indexOf(correct);
+    if (choices.length > 1 && correctPosition === lastQuizAnswerPos) {
+      const newPosition = (correctPosition + 1) % choices.length;
+      [choices[correctPosition], choices[newPosition]] = [choices[newPosition], choices[correctPosition]];
+      correctPosition = newPosition;
     }
+    lastQuizAnswerPos = correctPosition;
     return choices;
 }
 
@@ -1819,6 +1833,7 @@ function resetTopicScopedState(preserveFinalProgress = false) {
     flashcardsMode = 't2u';
     lastStr = null;
     lastPos = -1;
+    lastQuizAnswerPos = -1;
     quizCorrectStr = null;
     firstAttempt = true;
     selectedLeft = null;
