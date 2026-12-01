@@ -1175,7 +1175,7 @@ window.markAsLearned = function() {
 
 // Callback for flashcards round completion
 function completeFlashcardsRound() {
-    const success = shuffle(successCharacters)[0] + i18n.t('main|flashcards_completed');
+    const success = i18n.t('main|flashcards_completed');
 
     document.getElementById('flashcards-main').style.display = 'none';
 
