@@ -314,6 +314,7 @@ body {
 
 #completion-screen {
     text-align: center;
+    width: 100%;
 }
 
 /* errors-panel  */
@@ -422,12 +423,20 @@ body {
 
 .mode-toggle {
   cursor: pointer;
-  color: var(--border-color);
+  color: var(--flashcard-control-color);
   margin: 5px;
   padding: 0.7rem;
   display: inline-flex;
   align-items: center;
-  justify-content: center;}
+  justify-content: center;
+  border: 0;
+  background: transparent;
+}
+
+.flashcard-header .mode-toggle {
+    background-color: var(--flashcard-control-background);
+    border-radius: 8px;
+}
 
 .speed-controls {
     justify-content: flex-end;
@@ -447,7 +456,7 @@ body {
 .nav-btn {
     position: absolute;
     top: 35px;
-    opacity: 0.6;
+    opacity: 0.9;
     transform: translateY(-50%);
     z-index: 10;
     background: var(--primary-background);
@@ -455,8 +464,8 @@ body {
     height: 50px;
     border-radius: 50%;
     box-shadow: none;
-    border: 3px solid var(--border-color);
-    color: var(--border-color);
+    border: 3px solid var(--flashcard-control-color);
+    color: var(--flashcard-control-color);
     cursor: pointer;
     font-size: 2rem;
     user-select: none;
@@ -509,6 +518,14 @@ body {
 .card-controls .action-btn {
   flex: 0 0 auto;
   min-width: 140px;
+}
+
+.card-controls .action-btn.hard {
+    background-color: var(--flashcard-repeat-background);
+}
+
+.card-controls .action-btn.easy {
+    background-color: var(--flashcard-learn-background);
 }
 
 .flashcards-nav-dock > .action-btn {
@@ -861,6 +878,14 @@ body {
 .two-button-bar {
     display: flex;
     gap: 4%;        /* between buttons */
+}
+
+#recap-actions-bottom {
+    margin-top: 16px;
+}
+
+.recap-action {
+    white-space: nowrap;
 }
 
 .sent-action-bar {

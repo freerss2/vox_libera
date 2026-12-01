@@ -1,5 +1,5 @@
-c603eda69668ec562a13c7e8ff1e06a3 src\course.template.html
-42e916f554dd1a55439663e2bee99f1c js\common.js
+c12310bf65e711474b118ee38481733f src\course.template.html
+e140bff48ed3cf52bf0a7b4b9ef3a2c7 js\common.js
 ba4928cf3b0830165b94c3f622fea2ca js\i18n.js
 3445be42c00b81cf064ddbf22ae53e45 js\settings.js
 5ae663cfeb3cc3b24280743a4d74779a js\locales.js

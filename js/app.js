@@ -1179,7 +1179,7 @@ function completeFlashcardsRound() {
 
     document.getElementById('flashcards-main').style.display = 'none';
 
-    showWin(success);
+    showWin(success, true);
 }
 
 // --------------------------------- pairs
@@ -1624,7 +1624,7 @@ ${topic_stats_info}
 
 // Show completion summary per round
 // @param acc: accuracy in this round
-function showWin(acc) {
+function showWin(acc, showFlashcardCompletion = false) {
 
     // for final rounds increment the counter and check did we completed it
     const showSummary = updateFinalProgress(settings.getCurrentScreenId());
@@ -1635,6 +1635,10 @@ function showWin(acc) {
     if (gameScreenId) {
         const elm = document.getElementById(gameScreenId);
         if (elm) elm.innerHTML = '';
+    }
+    if (showFlashcardCompletion) {
+        document.getElementById('flashcards-screen').classList.remove('hidden');
+        document.getElementById('completion-screen').classList.remove('hidden');
     }
     // if recap is not empty
     if (roundRecap.length) {
@@ -2366,16 +2370,22 @@ function showDictionary(currentData, mode='') {
 
     const targetScreen = document.getElementById('screen-dictionary');
     const recapSummary = document.getElementById('recap-summary');
+    const recapActionsTop = recapSummary ? recapSummary.querySelector('.two-button-bar') : null;
+    const recapActionsBottom = document.getElementById('recap-actions-bottom');
     const lastScreenBtn = document.getElementsByClassName('last-screen-btn');
     const nextScreenBtn = document.getElementsByClassName('next-screen-btn');
     const onScreenActions = document.getElementsByClassName('on-screen-actions');
     if (mode === 'recap') {
       if (targetScreen) { targetScreen.classList.remove('hidden'); }
       if (recapSummary) { recapSummary.classList.remove('hidden'); }
+      if (recapActionsTop) { recapActionsTop.classList.remove('hidden'); }
+      if (recapActionsBottom) { recapActionsBottom.classList.remove('hidden'); }
       [...lastScreenBtn].forEach(e => { e.classList.add('hidden'); });
       [...nextScreenBtn].forEach(e => { e.classList.add('hidden'); });
     } else {
       if (recapSummary) { recapSummary.classList.add('hidden'); }
+      if (recapActionsTop) { recapActionsTop.classList.add('hidden'); }
+      if (recapActionsBottom) { recapActionsBottom.classList.add('hidden'); }
       [...onScreenActions].forEach(e => { e.classList.remove('hidden'); });
       if (mode === 'all') {
         [...lastScreenBtn].forEach(e => { e.classList.remove('hidden'); });

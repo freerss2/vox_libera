@@ -352,13 +352,13 @@
           <div id="recap-title" data-i18n="main|recap_title"></div>
           <div id="recap-subtitle" ></div>
           <div class="on-screen-actions two-button-bar">
-            <button class="action-btn easy row-btn full-width" onclick="renderCurrentScreen();">
+            <button class="action-btn easy row-btn full-width text-with-icon recap-action" onclick="renderCurrentScreen();">
               <svg class="emoji-icon">
                 <use href="#lucide-check"></use>
               </svg>
               <span data-i18n="main|sum-repeat">Repeat</span>
             </button>
-            <button class="action-btn easy default row-btn full-width" onclick="loadNextScreen();">
+            <button class="action-btn easy default row-btn full-width text-with-icon recap-action" onclick="loadNextScreen();">
               <span data-i18n="main|go_forward">Forward</span>
               <svg class="emoji-icon">
                 <use href="#lucide-chevrons-right"></use>
@@ -390,6 +390,20 @@
           </button>
         </div>
         <div id="dictionary-list"></div>
+        <div id="recap-actions-bottom" class="two-button-bar hidden">
+          <button class="action-btn easy row-btn full-width text-with-icon recap-action on-screen-actions" onclick="renderCurrentScreen();">
+            <svg class="emoji-icon">
+              <use href="#lucide-check"></use>
+            </svg>
+            <span data-i18n="main|sum-repeat">Repeat</span>
+          </button>
+          <button class="action-btn easy default row-btn full-width text-with-icon recap-action on-screen-actions" onclick="loadNextScreen();">
+            <span data-i18n="main|go_forward">Forward</span>
+            <svg class="emoji-icon">
+              <use href="#lucide-chevrons-right"></use>
+            </svg>
+          </button>
+        </div>
         <div class="next-screen-btn two-button-bar">
           <button class="action-btn easy row-btn full-width on-screen-actions" onclick="loadPrevNextScreen(-1);">
             <span data-i18n="main|go_back">Back</span>
@@ -416,7 +430,21 @@
       </div>
 
       <div id="flashcards-screen" class="game-screen flashcards-screen hidden">
-        <div id="completion-screen">               
+        <div id="completion-screen">
+          <div class="two-button-bar on-screen-actions">
+            <button class="action-btn easy row-btn full-width text-with-icon recap-action" onclick="renderCurrentScreen();">
+              <svg class="emoji-icon">
+                <use href="#lucide-check"></use>
+              </svg>
+              <span data-i18n="main|sum-repeat">Repeat</span>
+            </button>
+            <button class="action-btn easy default row-btn full-width text-with-icon recap-action" onclick="loadNextScreen();">
+              <span data-i18n="main|go_forward">Forward</span>
+              <svg class="emoji-icon">
+                <use href="#lucide-chevrons-right"></use>
+              </svg>
+            </button>
+          </div>
         </div>
         <div id="flashcards-main">
             <div class="flashcard-header">
