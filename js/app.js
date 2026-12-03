@@ -2839,13 +2839,18 @@ const actions = {
 // reset statistics for current topic
 function resetTopicStats() {
   let stats = getStats();
-  // for each word/sentence in current topic
-  const topicData = [...topics[settings.getCurrentTopic()]['words'], ...topics[settings.getCurrentTopic()]['sentences']];
+  const topicData = getRawTopicData(settings.getCurrentTopic(), ['words', 'sentences']);
 
   // erase it from stats
-  [...topicData].forEach(e => {delete stats[e[1]]});
+  topicData.forEach(item => {delete stats[itemDisplayText(item)]});
   // save stats back
   setStats(stats);
+  wordStats = stats;
+  updateDrawerStats();
+  const courseMap = document.getElementById('course-map');
+  if (!courseMap.classList.contains('hidden')) {
+      showTopicsCards();
+  }
   settings.setForceCloudSync(1);
   settings.markAsChanged();
   if (window.currentAccessToken) {
