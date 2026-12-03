@@ -529,7 +529,11 @@ body {
 }
 
 .flashcards-nav-dock > .action-btn {
+    display: flex;
     flex: 1;
+    align-items: center;
+    justify-content: center;
+    white-space: nowrap;
     min-width: 0;
 }
 
@@ -878,6 +882,22 @@ body {
 .two-button-bar {
     display: flex;
     gap: 4%;        /* between buttons */
+}
+
+.two-button-bar > .action-btn,
+.sent-action-bar > .action-btn,
+.last-screen-btn > .action-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    white-space: nowrap;
+}
+
+.two-button-bar > .action-btn .emoji-icon,
+.sent-action-bar > .action-btn .emoji-icon,
+.last-screen-btn > .action-btn .emoji-icon {
+    flex-shrink: 0;
 }
 
 #recap-actions-bottom {
