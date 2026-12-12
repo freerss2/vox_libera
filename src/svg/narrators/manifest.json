@@ -1,0 +1,40 @@
+[
+  {
+    "id": "Book",
+    "file": "book.svg",
+    "tags": [
+      "Book",
+      "object",
+      "classic"
+    ]
+  },
+  {
+    "id": "Globe",
+    "file": "globe.svg",
+    "tags": [
+      "Globe",
+      "object",
+      "classic"
+    ]
+  },
+  {
+    "id": "Alice",
+    "file": "alice.svg",
+    "tags": [
+      "Alice",
+      "human",
+      "classic",
+      "female"
+    ]
+  },
+  {
+    "id": "Bob",
+    "file": "bob.svg",
+    "tags": [
+      "Bob",
+      "human",
+      "classic",
+      "male"
+    ]
+  }
+]

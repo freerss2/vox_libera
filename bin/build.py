@@ -7,12 +7,17 @@ It also manages versioning by reading and updating a version.txt file, and ensur
 import os
 import re
 import hashlib
+import json
 import xml.etree.ElementTree as ET
 
 VERSION_FILE = "version.txt"
 CHECKSUMS_FILE = "checksums.txt"
 TEMPLATE_PATH = os.path.join("src", "course.template.html")
-LUCIDE_IMG_DIR = os.path.join("img", "lucide")
+LUCIDE_SVG_DIR = os.path.join("src", "svg", "lucide")
+NARRATOR_SVG_DIR = os.path.join("src", "svg", "narrators")
+NARRATOR_MANIFEST_PATH = os.path.join(NARRATOR_SVG_DIR, "manifest.json")
+NARRATOR_START_MARKER = "// BEGIN GENERATED NARRATORS"
+NARRATOR_END_MARKER = "// END GENERATED NARRATORS"
 PLACEHOLDER = "__VOX_LIBERA_SCRIPTS_PLACEHOLDER__"
 
 
@@ -99,6 +104,108 @@ def calculate_md5(filepath):
         return None # Return None if file doesn't exist
     return hash_md5.hexdigest()
 
+def load_narrators():
+    """
+    Load narrator metadata and SVG sources from the narrator manifest.
+    """
+    with open(NARRATOR_MANIFEST_PATH, 'r', encoding='utf-8') as f:
+        manifest = json.load(f)
+
+    if not isinstance(manifest, list) or not manifest:
+        raise ValueError(f"{NARRATOR_MANIFEST_PATH} must contain a non-empty array.")
+
+    narrators = []
+    seen_ids = set()
+    seen_files = set()
+
+    for entry in manifest:
+        if not isinstance(entry, dict):
+            raise ValueError("Each narrator manifest entry must be an object.")
+
+        narrator_id = entry.get("id")
+        tags = entry.get("tags")
+        svg_file = entry.get("file")
+
+        if not isinstance(narrator_id, str) or not narrator_id:
+            raise ValueError("Each narrator must have a non-empty string id.")
+        if narrator_id in seen_ids:
+            raise ValueError(f"Duplicate narrator id: {narrator_id}")
+        if not isinstance(tags, list) or not all(isinstance(tag, str) for tag in tags):
+            raise ValueError(f"Tags for narrator {narrator_id} must be an array of strings.")
+        if (not isinstance(svg_file, str) or not svg_file.endswith(".svg")
+                or os.path.basename(svg_file) != svg_file):
+            raise ValueError(f"Invalid SVG filename for narrator {narrator_id}: {svg_file}")
+        if svg_file in seen_files:
+            raise ValueError(f"SVG file is used by more than one narrator: {svg_file}")
+
+        svg_path = os.path.join(NARRATOR_SVG_DIR, svg_file)
+        with open(svg_path, 'r', encoding='utf-8') as f:
+            svg_source = f.read()
+        if not svg_source.strip():
+            raise ValueError(f"SVG source is empty: {svg_path}")
+
+        narrators.append({
+            "id": narrator_id,
+            "tags": tags,
+            "src": f"\n{svg_source}",
+        })
+        seen_ids.add(narrator_id)
+        seen_files.add(svg_file)
+
+    return narrators
+
+def generate_narrator_javascript():
+    """
+    Generate the NARRATORS JavaScript data declaration from source files.
+    """
+    lines = ["const NARRATORS = ["]
+
+    for narrator in load_narrators():
+        lines.extend([
+            "  {",
+            f"    id: {json.dumps(narrator['id'])},",
+            f"    tags: {json.dumps(narrator['tags'])},",
+            f"    src: {json.dumps(narrator['src'])},",
+        ])
+        lines.extend([
+            "  },",
+        ])
+
+    lines.append("];")
+    return "\n".join(lines)
+
+def update_narrator_javascript():
+    """
+    Replace the generated narrator data section in js/common.js.
+    """
+    common_js_path = os.path.join("js", "common.js")
+    with open(common_js_path, 'r', encoding='utf-8') as f:
+        content = f.read()
+
+    if (content.count(NARRATOR_START_MARKER) != 1
+            or content.count(NARRATOR_END_MARKER) != 1):
+        raise ValueError(f"Expected one pair of narrator markers in {common_js_path}.")
+
+    start = content.index(NARRATOR_START_MARKER)
+    end = content.index(NARRATOR_END_MARKER)
+    if end <= start:
+        raise ValueError(f"Narrator markers are out of order in {common_js_path}.")
+
+    generated_data = generate_narrator_javascript()
+    updated_content = (
+        content[:start]
+        + NARRATOR_START_MARKER
+        + "\n"
+        + generated_data
+        + "\n"
+        + content[end:]
+    )
+
+    if updated_content != content:
+        with open(common_js_path, 'w', encoding='utf-8') as f:
+            f.write(updated_content)
+        print(f"✅  Updated narrator data in {common_js_path}")
+
 def get_relevant_file_checksums(courses):
     """
     Calculate checksums for all files relevant to the course build process.
@@ -113,6 +220,19 @@ def get_relevant_file_checksums(courses):
     for common_file in common_files:
         common_file_path = os.path.join("js", common_file)
         checksums[common_file_path] = calculate_md5(common_file_path)
+
+    # Lucide SVGs embedded in the generated HTML
+    for svg_file in sorted(os.listdir(LUCIDE_SVG_DIR)):
+        if svg_file.endswith(".svg"):
+            svg_path = os.path.join(LUCIDE_SVG_DIR, svg_file)
+            checksums[svg_path] = calculate_md5(svg_path)
+
+    # Narrator metadata and SVG sources
+    checksums[NARRATOR_MANIFEST_PATH] = calculate_md5(NARRATOR_MANIFEST_PATH)
+    for svg_file in sorted(os.listdir(NARRATOR_SVG_DIR)):
+        if svg_file.endswith(".svg"):
+            svg_path = os.path.join(NARRATOR_SVG_DIR, svg_file)
+            checksums[svg_path] = calculate_md5(svg_path)
 
     # Course-specific files
     for course_id, web_scripts in courses.items():
@@ -302,15 +422,23 @@ def build(args):
     Main build function to generate course HTML files
     @return: rc
     """
-    # Get a value for next human-readable version
-    app_version = get_version(args.no_version_increment)
-
     if not os.path.exists(TEMPLATE_PATH):
         print(f"❌  Error: Template {TEMPLATE_PATH} not found!")
         return 1
 
+    try:
+        update_narrator_javascript()
+    except (OSError, ValueError) as error:
+        print(f"❌  Error preparing narrator data: {error}")
+        return 1
+
+    # Get a value for next human-readable version
+    app_version = get_version(args.no_version_increment)
+
     # Update app_version in js/common.js
     update_app_version(app_version)
+    if not args.no_version_increment:
+        save_checksums(get_relevant_file_checksums(find_courses()))
 
     # Read the template
     with open(TEMPLATE_PATH, 'r', encoding='utf-8') as f:
@@ -325,9 +453,9 @@ def build(args):
 
     # Get common embedded data
     print("ℹ️ Reading SVG embedded icons")
-    embedded_html = generate_svg_sprite(LUCIDE_IMG_DIR, id_prefix="lucide-")
+    embedded_html = generate_svg_sprite(LUCIDE_SVG_DIR, id_prefix="lucide-")
     if not embedded_html:
-        print(f"❌  Error: Failed to generate embedded HTML from {LUCIDE_IMG_DIR}!")
+        print(f"❌  Error: Failed to generate embedded HTML from {LUCIDE_SVG_DIR}!")
         return 1
 
     # Generate HTML per course
