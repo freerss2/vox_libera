@@ -131,15 +131,18 @@
                   </table>
 
                 <div id="topic-settings">
-                    <label class="pass-toggle" data-i18n-title="menu|topic_completed_hint">
-                        <input type="checkbox" id="topic-passed-checkbox" onchange="toggleTopicPassed()">
-                        <span data-i18n="menu|topic_completed">Topic is completed</span>
-                    </label>
-                    <button class="btn-reset text-with-icon" onclick="confirmResetTopicStats()" data-i18n-title="menu|reset_topic_stats_hint">
-                        <span data-i18n="menu|reset_topic_stats">Reset</span>
+                    <div class="topic-completion-setting">
+                        <span id="topic-completed-label" class="topic-completion-label" data-i18n="menu|topic_completed">Topic is completed</span>
+                        <label class="switch" data-i18n-title="menu|topic_completed_hint">
+                            <input type="checkbox" id="topic-passed-checkbox" aria-labelledby="topic-completed-label" onchange="toggleTopicPassed()">
+                            <span class="slider round"></span>
+                        </label>
+                    </div>
+                    <button class="nav-pair-button text-with-icon danger" onclick="confirmResetTopicStats()" data-i18n-title="menu|reset_topic_stats_hint">
                         <svg class="emoji-icon">
                           <use href="#lucide-delete"></use>
                         </svg>
+                        <span data-i18n="menu|reset_topic_stats">Reset</span>
                     </button>
                 </div>
             </div>
@@ -245,23 +248,18 @@
               <span data-i18n="menu|export">Export</span>
             </button>
             <input type="file" id="file-import-input" class="hidden" accept=".json">
-            <button class="nav-pair-button text-with-icon" onclick="document.getElementById('file-import-input').click()">
+            <button class="nav-pair-button text-with-icon danger" onclick="document.getElementById('file-import-input').click()">
               <svg class="emoji-icon">
                 <use href="#lucide-upload"></use>
               </svg>
               <span data-i18n="menu|import">Import</span>
             </button>
-        </div>
-
-        <div class="setting-item">
-          <span class="btn-reset" onclick="confirmResetStats();">
-            <span class="text-with-icon">
+            <button class="nav-pair-button text-with-icon danger" onclick="confirmResetStats();">
               <svg class="emoji-icon">
                 <use href="#lucide-delete"></use>
               </svg>
               <span data-i18n="menu|reset-all-stat">Reset all statistics</span>
-            </span>
-          </span>
+            </button>
         </div>
 
         <h3 class="text-with-icon">
@@ -272,25 +270,23 @@
         </h3>
 
         <div class="drawer-footer">
-
-          <div class="setting-item" style="display: block;">
+          <div class="developer-info">
             <div id="versions-info"></div>
             <div id="sync-info" class="sync-info"></div>
           </div>
 
-          <div class="setting-item">
-            <a href="https://github.com/freerss2/vox_libera"  target="_blank" class="footer-link github-link text-with-icon">
+          <div class="developer-links">
+            <a href="https://github.com/freerss2/vox_libera" target="_blank" rel="noopener noreferrer" class="nav-pair-button text-with-icon developer-link-button">
               <svg class="emoji-icon">
                 <use href="#lucide-book"></use>
               </svg>
-              Help & Sources
+              <span>Help &amp; Sources</span>
             </a>
-
-            <a href="https://freerss2.github.io/vox_libera/"  target="_blank" class="footer-link github-link text-with-icon">
+            <a href="https://freerss2.github.io/vox_libera/" target="_blank" rel="noopener noreferrer" class="nav-pair-button text-with-icon developer-link-button">
               <svg class="emoji-icon">
                 <use href="#lucide-github"></use>
               </svg>
-              Online version
+              <span>Online version</span>
             </a>
           </div>
         </div>

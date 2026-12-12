@@ -2775,6 +2775,13 @@ window.toggleTopicPassed = function() {
         titleContainer.classList.remove('is-passed');
     }
 
+    const cardCheckbox = document.querySelector(
+        '#current-topic-card .card-completion-setting input[type="checkbox"]'
+    );
+    if (cardCheckbox) {
+        cardCheckbox.checked = isChecked;
+    }
+
     setTopicState(settings.getCurrentTopic(), Number(isChecked));
 }
 

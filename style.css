@@ -505,16 +505,6 @@ body {
     min-width: 300px;
 }
 
-.btn-reset {
-    border-color: var(--error-color);
-    color: var(--error-color);
-    border-width: 1px;
-    border-style: solid;
-    padding: 8px;
-    border-radius: 6px;
-    cursor: pointer;
-}
-
 .card-controls .action-btn {
   flex: 0 0 auto;
   min-width: 140px;
@@ -1214,6 +1204,8 @@ body {
 }
 
 .drawer {
+    --drawer-control-gap: 10px;
+
     display: flex;
     flex-direction: column;
     position: fixed;
@@ -1282,6 +1274,7 @@ body {
     white-space: nowrap;
     overflow: hidden;
     border-top: none;
+    border-bottom: none;
 }
 
 .topic-stats {
@@ -1391,13 +1384,13 @@ body {
 
 #topic-settings {
     display: flex;
-    justify-content: space-between;
-    align-items: center;
+    flex-direction: column;
+    align-items: stretch;
+    gap: var(--drawer-control-gap);
     padding: 9px 0;
     margin-bottom: 5px;
-    font-size: 0.8rem;
+    font-size: 0.85rem;
     border-top: 1px solid var(--color-neutral-200);
-    border-bottom: 1px solid var(--color-neutral-200);
 }
 
 #topic-settings.hidden {
@@ -1406,54 +1399,14 @@ body {
     pointer-events: none;
 }
 
-.pass-toggle {
+.topic-completion-setting {
     display: flex;
+    justify-content: space-between;
     align-items: center;
-    gap: 5px;
-    cursor: pointer;
-    color: var(--color-neutral-850);
+    padding: 0 5px;
 }
 
-#topic-passed-checkbox {
-    appearance: none;
-    width: 18px;
-    height: 18px;
-    border: 2px solid var(--border-color);
-    border-radius: 4px;
-    background-color: var(--primary-background);
-    cursor: pointer;
-    position: relative;
-    transition: all 0.2s ease;
-    outline: none;
-}
-
-#topic-passed-checkbox:hover {
-    border-color: var(--primary-color);
-    background-color: rgb(var(--primary-rgb), 0.03);
-}
-
-#topic-passed-checkbox:checked {
-    border-color: var(--primary-color);
-    background-color: var(--primary-color);
-}
-
-#topic-passed-checkbox::after {
-    content: "✓";
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%) scale(0);
-    font-size: 14px;
-    color: var(--primary-contrast-color);
-    font-weight: bold;
-    transition: transform 0.2s ease-out;
-}
-
-#topic-passed-checkbox:checked::after {
-    transform: translate(-50%, -50%) scale(1);
-}
-
-.drawer-title.is-passed .pass-toggle {
+.drawer-title.is-passed .topic-completion-label {
     color: var(--primary-color);
 }
 
@@ -1470,8 +1423,8 @@ body {
 
 .nav-controls {
     display: flex;
-    justify-content: space-between;
-    gap: 10px;
+    flex-direction: column;
+    gap: var(--drawer-control-gap, 10px);
     margin-top: 10px;
 }
 
@@ -1481,8 +1434,15 @@ body {
     background: var(--primary-background);
     cursor: pointer;
     font-size: 0.85rem;
-    flex: 1;
+    font-family: inherit;
     padding: 8px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.nav-pair-button.danger {
+    border-color: var(--error-color);
+    color: var(--error-color);
 }
 
 .drawer-content {
@@ -1532,6 +1492,14 @@ body {
   padding: 0 5px;
 }
 
+.drawer-content > .setting-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--drawer-control-gap);
+  margin: 0 0 var(--drawer-control-gap);
+  padding: 0 5px;
+}
+
 #sync-auth-container.sync-login-needed {
   border: 2px solid var(--primary-color);
   border-radius: 8px;
@@ -1542,12 +1510,13 @@ body {
   padding: 0;
 }
 
-.setting-item { 
+.setting-item,
+.settings-item {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    margin-bottom: 15px;
-    padding: 10px 5px;
+    margin-bottom: var(--drawer-control-gap, 10px);
+    padding: 0 5px;
 }
 
 /* state switch */
@@ -1558,6 +1527,10 @@ body {
     border-radius: 10px;
     padding: 2px;
     margin-top: 8px;
+}
+
+.drawer-content > .setting-group > .segmented-control {
+    margin-top: 0;
 }
 
 .segmented-control input { display: none; }
@@ -1639,7 +1612,26 @@ input:checked + .slider::before { transform: translateX(24px); }
 
 .drawer-footer {
     margin-top: auto;
-    padding: 20px;
+    padding: 20px 5px;
+}
+
+.developer-info {
+    margin-bottom: var(--drawer-control-gap, 10px);
+}
+
+.developer-links {
+    display: flex;
+    flex-direction: column;
+    gap: var(--drawer-control-gap, 10px);
+}
+
+.developer-link-button {
+    color: var(--color-neutral-800);
+    text-decoration: none;
+}
+
+.developer-link-button:hover {
+    background: var(--color-neutral-150);
 }
 
 .sync-info {
