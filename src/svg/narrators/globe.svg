@@ -118,21 +118,37 @@
   <g>
     <g id="emotion-left-lower-eyelid" class="emotion-layer">
       <path class="st1" d="M221.44,139.87c-.17,2.45.67,4.92,2.54,6.91,3.02,3.21,5.47,3.24,8.6.1,1.9-1.89,2.46-3.5,2.46-7.05"/>
+      <path
+         style="opacity:0.5;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.855833;stroke-linecap:butt;stroke-dasharray:none;stroke-opacity:1"
+         d="m 222.33532,140.26771 11.92386,0.0216"
+         id="path20-2" />
     </g>
   </g>
   <g>
     <g id="emotion-left-upper-eyelid" class="emotion-layer">
       <path class="st1" d="M235.04,139.83c0-3.55-.56-5.15-2.46-7.04h-.01c-3.12-3.12-3.81-3.08-7.75.44-2.08,1.85-3.22,4.23-3.38,6.64"/>
+      <path
+         style="opacity:0.5;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.855833;stroke-linecap:butt;stroke-dasharray:none;stroke-opacity:1"
+         d="m 222.32343,139.64717 11.92386,0.0216"
+         id="path20-4" />
     </g>
   </g>
   <g>
     <g id="emotion-right-lower-eyelid" class="emotion-layer">
       <path class="st1" d="M178.24,146.09c-1.28,2.48-2.13,2.95-5.31,2.95-3.36,0-3.99-.4-5.48-3.53-1.04-2.16-1.57-3.9-1.59-5.54h13.8c.15,1.97-.33,4.01-1.42,6.12Z"/>
+      <path
+         style="opacity:0.5;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.855833;stroke-linecap:butt;stroke-dasharray:none;stroke-opacity:1"
+         d="m 167.62304,140.26982 11.92386,0.0216"
+         id="path20-7" />
     </g>
   </g>
   <g>
     <g id="emotion-right-upper-eyelid" class="emotion-layer">
       <path class="st1" d="M179.6,139.97h-13.8c-.02-1.84.6-3.57,1.89-5.68,2.95-4.84,6.82-4.47,10.28.97h.01c.96,1.52,1.51,3.09,1.62,4.71h0Z"/>
+      <path
+         style="opacity:0.5;fill:none;fill-opacity:1;stroke:#000000;stroke-width:0.855833;stroke-linecap:butt;stroke-dasharray:none;stroke-opacity:1"
+         d="m 167.59111,139.66716 11.92386,0.0216"
+         id="path20-1" />
     </g>
   </g>
 
