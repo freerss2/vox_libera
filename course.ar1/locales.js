@@ -210,6 +210,30 @@ Salamtak ('''سَلَامْتَك''') / Salamtik ('''سَلَامْتِك'''): �
 '''بْيِضَلّ إثْنَعْشَر يَوْم''' __bidall itna'shar yom__ = годен еще 12 дней.
 **Оплата.** '''المَجْموع''' __il-majmu'__ — итого. '''حَقّه''' __ha''o__ — его цена. '''بِالبِطاقة''' __bil-bitaqa__ — картой, '''كاش''' __cash__ — наличными. Если карта не проходит: '''بِطاقْتي ما عَم بِتْمْرُق''' __bita'ti ma 'am bitmru'__ — моя карта не проходит. Если скидка не применилась: '''الخَصِم ما نِزِل''' __il-khusum ma nizil__ — скидка не «спустилась» / не прошла.
 `,
+      "supermarket_2": `### Коротко о теме
+
+**Итого и цена.**
+'''المَجْموع''' **il-majmu'** — итого.
+'''حَقّه''' **ha''o** — его цена.
+Платим так: '''دَفَع بِالبِطاقة''' **dafa' bil-bitaqa** — заплатил картой, '''دَفَع كاش''' **dafa' cash** — заплатил наличными.
+
+**Карта не проходит.**
+'''بِطاقْتي ما عَم بِتْمْرُق''' **bita'ti ma 'am bitmru'** — моя карта не проходит.
+Ответ в магазине: '''جَرِّب تِمْرُق البِطاقة كَمان مَرّة''' **jarrib timru' il-bitaqa kaman marra** — попробуйте провести карту ещё раз.
+
+**Разбить сумму.**
+'''فيني أُقْسُم المَبْلَغ عَلى دَفْعَتَيْن؟''' **fini aqsum il-mablagh 'a daf'atein?** — можно разбить сумму на два платежа?
+Модель ответа: '''أَرْبَعين لِيرة كاش وَسَبْعة وَأَرْبَعين بِالبِطاقة''' **arba'in lira cash w saba' w arba'in bil-bitaqa** — 40 лир наличными и 47 картой.
+
+**Скидка не прошла.**
+'''الخَصِم ما نِزِل''' **il-khusum ma nizil** — скидка не «спустилась» / не прошла.
+'''الخَصِم''' **il-khusum** ты уже знаешь, здесь новое только '''ما نِزِل''' **ma nizil**.
+
+**Пакет и чек.**
+'''بَلا كيس''' **bala kis** — без пакета,
+'''بَدَّك الفاتورة؟''' **baddak il-fatura?** — тебе нужен чек?
+'''صُنْدوق''' **sandu'** — сама касса, место, где платят.
+`,
       "on_road_1": `### Краткие заметки по этой теме
 
 **Msakkra 'alayya** ('''مْسَكْرَة عَلَيَّ'''): Дословно «закрыта на меня». Идеальная фраза для ситуации, когда кто-то подпёр вашу машину или заблокировал выезд.
@@ -257,6 +281,7 @@ Salamtak ('''سَلَامْتَك''') / Salamtik ('''سَلَامْتِك'''): �
       "At the Market": "На рынке",
       "Health 1": "Здоровье 1",
       "In the supermarket": "В супермаркете",
+      "At the cash-desk": "На кассе",
       "Cars and traffic": "Автомобили и дорожное движение",
       "Tell about your family": "Рассказ о семье",
       "Practice the Learned": "Тренируем Выученное",
@@ -314,11 +339,18 @@ Salamtak ('''سَلَامْتَك''') / Salamtik ('''سَلَامْتِك'''): �
 ##story-line## ''' عندي جرح بالإيد، لازم مرهم وضمادة؟@عِنْدِي جُرْح بِالإِيد، لَازِم مَرْهَم وِضِمَادَة؟ ''' ##story-translation## У меня рана на руке, нужна мазь и бинт? ##story-transcr## 'Indi jurh bil-id, lazim marham w-dimada?
 ##story-line## ''' إيه، وخوذ هاي الحبّة لو سمحت. كلّ شي تمام.@إِيه، وِخُوذ هَاي الْحَبَّة لَوْ سَمَحْت. كُلّ شِي تَمَام. ''' ##story-translation## Да, и примите эту таблетку, пожалуйста. Всё в порядке. ##story-transcr## Eh, w-khud hay il-habba law samaht. Kull shi tamam.`,
       "supermarket_1": `##story-line## ''' رامي راح عالسّوبرماركت الصّبح بكّير@رامي راح عَالسّوبِرْمارْكِت الصُّبْح بَكّير ''' ##story-translation## Рами рано утром пошел в супермаркет ##story-transcr## rami rah 'as-supermarket is-subih bakkir
-##story-line## ''' أخذ ميتين غرام جبنة ورغيف خبز@أَخَذ ميتَيْن غْرام جِبْنة وَرَغيف خُبِز ''' ##story-translation## Взял двести грамм сыра и батон хлеба ##story-transcr## akhad mitein ghram jibne w rghif khubiz
-##story-line## ''' الحليب كان أرخص بسّ قرّب يخلص@الحَليب كان أَرْخَص بَسّ قَرَّب يِخْلَص ''' ##story-translation## Молоко было дешевле, но скоро истекает ##story-transcr## il-halib kan arkhas bass qarrab yikhlas
-##story-line## ''' سأل البيّاع عن تاريخ الجّبنة@سَأَل البَيّاع عَن تاريخ الجِّبْنة ''' ##story-translation## Спросил продавца о сроке сыра ##story-transcr## sa'al il-bayya' 'an tarikh il-jibne
-##story-line## ''' المجموع طلع خمسة وستّين ليرة@المَجْموع طِلِع خَمْسة وَسِتّين لِيرة ''' ##story-translation## Итого вышло шестьдесят пять лир ##story-transcr## il-majmu' tili' khamse w sittin lira
-##story-line## ''' دفع بالبطاقة وروّح عالبيت مبسوط@دَفَع بِالبِطاقة وَرَوَّح عَالبَيْت مَبْسوط ''' ##story-translation## Заплатил картой и довольный пошел домой ##story-transcr## dafa' bil-bitaqa w rawwah 'al-beit mabsut`,
+##story-line## ''' سأل عن حليب ثلاثة بالميّة دسم بدون لاكتوز@سَأَل عَن حَليب ثْلاثة بِالمِيّة دَسَم بِدون لاكْتوز ''' ##story-translation## Спросил про молоко 3 процента жирности без лактозы ##story-transcr## sa'al 'an halib tlate bil-miyye dasam bidun laktuz
+##story-line## ''' البيّاع قال في جبنة بلا ملح قليل الدّسم@البَيّاع قال في جِبْنة بَلا مِلِح قَليل الدَّسَم ''' ##story-translation## Продавец сказал, что есть сыр без соли, маложирный ##story-transcr## il-bayya' al fi jibne bala milih qalil id-dasam
+##story-line## ''' قال إوزنّي ميتين غرام من هالجّبنة@قال إِوْزِنّي ميتَيْن غْرام مِن هالجِّبْنة ''' ##story-translation## Сказал: взвесь мне 200 грамм этого сыра ##story-transcr## al wzinni mitein ghram min hal-jibne
+##story-line## ''' سأل عن تاريخ الانتهاء والخصم بالميّة@سَأَل عَن تاريخ الانْتِهاء وَالخَصِم بِالمِيّة ''' ##story-translation## Спросил про срок годности и скидку в процентах ##story-transcr## sa'al 'an tarikh il-intiha wil-khusum bil-miyye
+##story-line## ''' أخذ الجّبنة والحليب وروّح عالبيت مبسوط@أَخَذ الجِّبْنة وَالحَليب وَرَوَّح عَالبَيْت مَبْسوط ''' ##story-translation## Взял сыр и молоко и довольный пошел домой ##story-transcr## akhad il-jibne wil-halib w rawwah 'al-beit mabsut`,
+      "supermarket_2": `##story-line## ''' رامي راح عالصّندوق مع الجّبنة والحليب@رامي راح عَالصُّنْدوق مَع الجِّبْنة وَالحَليب ''' ##story-translation## Рами пошел на кассу с сыром и молоком ##story-transcr## rami rah 'as-sandu' ma' il-jibne wil-halib
+##story-line## ''' المجموع طلع سبعة وتمانين ليرة@المَجْموع طِلِع سَبْعة وَتْمانين لِيرة ''' ##story-translation## Итого вышло 87 лир ##story-transcr## il-majmu' tili' saba' w tmanin lira
+##story-line## ''' قال الخصم ما نزل@قال الخَصِم ما نِزِل ''' ##story-translation## Сказал, что скидка не прошла ##story-transcr## al il-khusum ma nizil
+##story-line## ''' بطاقتو ما عم بتمرق، جرّب كمان مرّة@بِطاقْتو ما عَم بِتْمْرُق، جَرِّب كَمان مَرّة ''' ##story-translation## Его карта не проходит, попробуйте ещё раз ##story-transcr## bita'to ma 'am bitmru', jarrib kaman marra
+##story-line## ''' قال فيني أقسم المبلغ على دفعتين؟@قال فيني أُقْسُم المَبْلَغ عَلى دَفْعَتَيْن؟ ''' ##story-translation## Сказал: можно разбить сумму на два платежа? ##story-transcr## al fini aqsum il-mablagh 'a daf'atein?
+##story-line## ''' دفع أربعين ليرة كاش وسبعة وأربعين بالبطاقة@دَفَع أَرْبَعين لِيرة كاش وَسَبْعة وَأَرْبَعين بِالبِطاقة ''' ##story-translation## Заплатил 40 лир наличными и 47 картой ##story-transcr## dafa' arba'in lira cash w saba' w arba'in bil-bitaqa
+##story-line## ''' أخذ الكيس والفاتورة وروّح عالبيت مبسوط@أَخَذ الكيس وَالفاتورة وَرَوَّح عَالبَيْت مَبْسوط ''' ##story-translation## Взял пакет и чек и довольный пошел домой ##story-transcr## akhad il-kis wil-fatura w rawwah 'al-beit mabsut`,
       "on_road_1": `##story-line## ''' يا زلمة، تطّلّع! هاي السّيّارة مسكرة عليّ، مش قادر أاخذ سيّارتي.@يَا زَلَمَة، تَطَّلَّع! هَاي السَّيَّارَة مْسَكْرَة عَلَيَّ، مِش قَادِر أَاْخُذ سَيَّارْتِي. ''' ##story-translation## Дружище, посмотри! Эта машина заблокировала меня, я не могу выехать. ##story-transcr## Ya zalame, tittalla'! Hay as-sayyara msakkra 'alayya, mish qadir akhud sayyarti.
 ##story-line## ''' شو هالبهدلة! إذا ما بيجي هلّأ، بدّي أتّصل بالشّرطة.@شُو هَالْبَهْدَلَة! إِذَا مَا بْيِجِي هَلَّأ، بَدِّي أَتَّصِل بِالشُّرْطَة. ''' ##story-translation## Что за безобразие! Если он сейчас не прийдёт, я вызову полицию. ##story-transcr## Shu hal-bahdala! Idha ma byiji halla', biddi attasil bish-shurta.
 ##story-line## ''' صبرك شويّ، صاحبها بالصّيدليّة. لفّ من هونك وصفّ عالموقف.@صَبْرَك شْوَيّ، صَاحِبْهَا بِالصَّيْدَلِيَّة. لَفّ مِن هُونِك وِصَفّ عَالْمَوْقِف. ''' ##story-translation## Потерпи немного, хозяин в аптеке. Поверни вон там и припаркуйся на парковке. ##story-transcr## Sabrak shwayy, sahibha bis-saydaliyya. Laff min honik w-saff 'al-mawqif.
@@ -1029,39 +1061,29 @@ Salamtak ('''سَلَامْتَك''') / Salamtik ('''سَلَامْتِك'''): �
       "to slice": "нарезать",
       "thin": "тонкий",
       "thinner": "тоньше",
-      "piece / chunk": "кусок",
+      "piece": "кусок",
       "expiry date": "срок годности",
       "product": "продукт",
       "to remain good": "оставаться годным",
       "to expire": "истекать",
-      "flour": "мука",
-      "wheat": "пшеница",
-      "whole": "цельный",
-      "section": "секция",
-      "loaf": "батон",
-      "its price": "его цена",
-      "total": "общая сумма",
-      "card": "карта",
-      "to not go through (card)": "не проходит",
-      "try": "попробуй",
-      "to split": "разбить / разделить",
-      "amount": "сумма",
-      "payment": "платеж",
-      "two payments": "два платежа",
-      "to not apply (discount)": "не прошла",
-      "to pay": "заплатил",
+      "ham": "ветчина",
+      "freshest": "самый свежий",
+      "good (feminine)": "годна",
+      "percent": "процент",
+      "fat": "жирность, жир",
+      "low fat": "маложирный",
+      "full fat": "цельный, полной жирности",
+      "without (colloquial)": "без, лишённый (разг)",
+      "offer": "акция, предложение",
       "ten": "десять",
       "twelve": "двенадцать",
       "eighteen": "восемнадцать",
-      "fourteen": "четырнадцать",
       "twenty-five": "двадцать пять",
-      "sixty-five": "шестьдесят пять",
+      "three": "три",
+      "one hundred": "сто",
+      "fifty": "пятьдесят",
       "two hundred": "двести",
       "three hundred": "триста",
-      "four hundred": "четыреста",
-      "forty": "сорок",
-      "forty-seven": "сорок семь",
-      "eighty-seven": "восемьдесят семь",
       "This cheese is cheaper by 10 lira": "Этот сыр дешевле на 10 лир",
       "That cheese is more expensive by 12 lira": "Тот сыр дороже на 12 лир",
       "Weigh 150 grams of cheese for me": "Взвесьте мне 150 грамм сыра",
@@ -1073,17 +1095,66 @@ Salamtak ('''سَلَامْتَك''') / Salamtik ('''سَلَامْتِك'''): �
       "This cheese is good until the 25th": "Этот сыр годен до 25 числа",
       "Give me 300 grams of the freshest cheese": "Дайте 300 грамм самого свежего сыра",
       "This milk is cheaper but expires tomorrow": "Это молоко дешевле, но завтра истекает",
+      "This milk is 3% fat": "Это молоко 3 процента жирности",
+      "I want milk without lactose please": "Мне молоко без лактозы, пожалуйста",
+      "Give me cheese without salt, low fat": "Дай мне сыр без соли, маложирный",
+      "Is there bread without sugar please?": "Есть хлеб без сахара, пожалуйста?",
+      "Is this bread without gluten please?": "Этот хлеб без глютена, пожалуйста?",
+      "This milk is full fat, that one is low fat": "Это молоко цельное, а то — маложирное",
+      "The discount is 10% on cheese": "Скидка 10 процентов на сыр",
+      "Is there an offer on milk today?": "Сегодня на молоко есть акция?",
+      "What percent fat is this cheese please?": "Сколько процентов жирности в этом сыре, пожалуйста?",
+      "flour": "мука",
+      "wheat": "пшеница",
+      "section": "секция",
+      "loaf": "батон",
+      "its price": "его цена",
+      "together": "вместе",
+      "total": "общая сумма",
+      "card": "карта",
+      "to not go through (card)": "не проходит",
+      "try": "попробуй",
+      "one more time": "ещё раз",
+      "to split": "разбить / разделить",
+      "amount": "сумма",
+      "payment": "платёж",
+      "two payments": "два платежа",
+      "to not apply (discount)": "не прошла",
+      "to pay": "заплатил",
+      "bag": "пакет",
+      "receipt": "чек",
+      "cash register": "касса",
+      "fourteen": "четырнадцать",
+      "seven hundred fifty": "семьсот пятьдесят",
+      "thirteen": "тринадцать",
+      "four hundred": "четыреста",
+      "nine": "девять",
+      "twenty-one": "двадцать один",
+      "eighty-seven": "восемьдесят семь",
+      "sixty-five": "шестьдесят пять",
+      "forty": "сорок",
+      "forty-seven": "сорок семь",
       "Wholemeal bread is in section 14": "Хлеб из цельной муки в 14 секции",
+      "Where is the bread section please?": "Где секция хлеба, пожалуйста?",
+      "The dairy section is this first section": "Молочная секция — это первая секция",
+      "Where is the vegetables and fruits section please?": "Где секция овощей и фруктов, пожалуйста?",
+      "Bread is in section 14, cheese is in section 5": "Хлеб в 14 секции, сыр в 5 секции",
       "The big loaf 750 grams costs 13 lira": "Большой батон 750 грамм стоит 13 лир",
       "The small loaf 400 grams costs 9 lira": "Маленький батон 400 грамм стоит 9 лир",
       "A kilo of apples costs 12 lira": "Килограмм яблок стоит 12 лир",
       "Apples and bread together are 21 lira": "Яблоки и хлеб вместе 21 лира",
+      "Is there an offer on apples today?": "Сегодня на яблоки есть акция?",
       "The total is 87 lira": "Общая сумма покупок 87 лир",
+      "The total is 65 lira, I paid cash": "Итого 65 лир, заплатил наличными",
       "My card is not going through": "Моя карта почему-то не проходит",
       "Try to swipe the card again": "Попробуйте провести карту еще раз",
       "Can I split the amount into two payments?": "Можно разбить сумму на два платежа?",
       "40 lira cash and 47 by card": "40 лир наличными и 47 картой",
       "The 12 lira discount didn't apply": "Скидка в 12 лир не прошла",
+      "I want a big bag please": "Мне большой пакет, пожалуйста",
+      "Without a bag, thanks, I have a bag": "Без пакета, спасибо, у меня есть пакет",
+      "Do you want the receipt? Yes, please": "Вам нужен чек? Да, пожалуйста",
+      "I paid by card, where is the receipt please?": "Я заплатил картой, где чек, пожалуйста?",
       "intersection": "перекрёсток",
       "traffic light": "светофор",
       "turn / bend": "поворот",

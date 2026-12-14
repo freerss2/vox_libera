@@ -44,351 +44,272 @@ story:
       en: Rami went to the supermarket early in the morning.
       transliteration: "rami rah 'as-supermarket is-subih bakkir"
 
-    - ar: أَخَذ ميتَيْن غْرام جِبْنة وَرَغيف خُبِز
-      en: He took two hundred grams of cheese and a loaf of bread.
-      transliteration: "akhad mitein ghram jibne w rghif khubiz"
+    - ar: سَأَل عَن حَليب ثْلاثة بِالمِيّة دَسَم بِدون لاكْتوز
+      en: He asked about milk with 3% fat without lactose.
+      transliteration: "sa'al 'an halib tlate bil-miyye dasam bidun laktuz"
 
-    - ar: الحَليب كان أَرْخَص بَسّ قَرَّب يِخْلَص
-      en: The milk was cheaper but it is about to expire.
-      transliteration: "il-halib kan arkhas bass qarrab yikhlas"
+    - ar: البَيّاع قال في جِبْنة بَلا مِلِح قَليل الدَّسَم
+      en: The seller said there is cheese without salt, low fat.
+      transliteration: "il-bayya' al fi jibne bala milih qalil id-dasam"
 
-    - ar: سَأَل البَيّاع عَن تاريخ الجِّبْنة
-      en: He asked the seller about the cheese date.
-      transliteration: "sa'al il-bayya' 'an tarikh il-jibne"
+    - ar: قال إِوْزِنّي ميتَيْن غْرام مِن هالجِّبْنة
+      en: He said weigh 200 grams of this cheese for me.
+      transliteration: "al wzinni mitein ghram min hal-jibne"
 
-    - ar: المَجْموع طِلِع خَمْسة وَسِتّين لِيرة
-      en: The total came to sixty-five lira.
-      transliteration: "il-majmu' tili' khamse w sittin lira"
+    - ar: سَأَل عَن تاريخ الانْتِهاء وَالخَصِم بِالمِيّة
+      en: He asked about the expiry date and the discount in percent.
+      transliteration: "sa'al 'an tarikh il-intiha wil-khusum bil-miyye"
 
-    - ar: دَفَع بِالبِطاقة وَرَوَّح عَالبَيْت مَبْسوط
-      en: He paid by card and went home happy.
-      transliteration: "dafa' bil-bitaqa w rawwah 'al-beit mabsut"
+    - ar: أَخَذ الجِّبْنة وَالحَليب وَرَوَّح عَالبَيْت مَبْسوط
+      en: He took the cheese and the milk and went home happy.
+      transliteration: "akhad il-jibne wil-halib w rawwah 'al-beit mabsut"
 
   ru:
     - ar: رامي راح عَالسّوبِرْمارْكِت الصُّبْح بَكّير
       ru: Рами рано утром пошел в супермаркет
       transliteration: "rami rah 'as-supermarket is-subih bakkir"
 
-    - ar: أَخَذ ميتَيْن غْرام جِبْنة وَرَغيف خُبِز
-      ru: Взял двести грамм сыра и батон хлеба
-      transliteration: "akhad mitein ghram jibne w rghif khubiz"
+    - ar: سَأَل عَن حَليب ثْلاثة بِالمِيّة دَسَم بِدون لاكْتوز
+      ru: Спросил про молоко 3 процента жирности без лактозы
+      transliteration: "sa'al 'an halib tlate bil-miyye dasam bidun laktuz"
 
-    - ar: الحَليب كان أَرْخَص بَسّ قَرَّب يِخْلَص
-      ru: Молоко было дешевле, но скоро истекает
-      transliteration: "il-halib kan arkhas bass qarrab yikhlas"
+    - ar: البَيّاع قال في جِبْنة بَلا مِلِح قَليل الدَّسَم
+      ru: Продавец сказал, что есть сыр без соли, маложирный
+      transliteration: "il-bayya' al fi jibne bala milih qalil id-dasam"
 
-    - ar: سَأَل البَيّاع عَن تاريخ الجِّبْنة
-      ru: Спросил продавца о сроке сыра
-      transliteration: "sa'al il-bayya' 'an tarikh il-jibne"
+    - ar: قال إِوْزِنّي ميتَيْن غْرام مِن هالجِّبْنة
+      ru: "Сказал: взвесь мне 200 грамм этого сыра"
+      transliteration: "al wzinni mitein ghram min hal-jibne"
 
-    - ar: المَجْموع طِلِع خَمْسة وَسِتّين لِيرة
-      ru: Итого вышло шестьдесят пять лир
-      transliteration: "il-majmu' tili' khamse w sittin lira"
+    - ar: سَأَل عَن تاريخ الانْتِهاء وَالخَصِم بِالمِيّة
+      ru: Спросил про срок годности и скидку в процентах
+      transliteration: "sa'al 'an tarikh il-intiha wil-khusum bil-miyye"
 
-    - ar: دَفَع بِالبِطاقة وَرَوَّح عَالبَيْت مَبْسوط
-      ru: Заплатил картой и довольный пошел домой
-      transliteration: "dafa' bil-bitaqa w rawwah 'al-beit mabsut"
-
+    - ar: أَخَذ الجِّبْنة وَالحَليب وَرَوَّح عَالبَيْت مَبْسوط
+      ru: Взял сыр и молоко и довольный пошел домой
+      transliteration: "akhad il-jibne wil-halib w rawwah 'al-beit mabsut"
 
 sentences:
 
-- ar: "هاد الجِّبْنة أَرْخَص بِـعَشَر لِيرة"
-  en: "This cheese is cheaper by 10 lira"
-  transliteration: "had il-jibne arkhas bi-'ashar lira"
-  ru: "Этот сыр дешевле на 10 лир"
-
-- ar: "هاديك الجِّبْنة أَغْلى بِـإثْنَعْشَر لِيرة"
-  en: "That cheese is more expensive by 12 lira"
-  transliteration: "hadik il-jibne aghla bi-itna'shar lira"
-  ru: "Тот сыр дороже на 12 лир"
-
-- ar: "إِوْزِنّي مِيّة وَخَمْسين غْرام جِبْنة"
-  en: "Weigh 150 grams of cheese for me"
-  transliteration: "wzinni miyye w khamsin ghram jibne"
-  ru: "Взвесьте мне 150 грамм сыра"
-
-- ar: "إِوْزِنّي ميتَيْن وَخَمْسين غْرام مْرْتَدَلّا لَوْ سَمَحْت"
-  en: "Weigh 250 grams of ham please"
-  transliteration: "wzinni mitein w khamsin ghram murtadella law samaht"
-  ru: "Взвесьте 250 грамм ветчины пожалуйста"
-
-- ar: "أَقَطِّعْها رْفيع وَلّا أُتْرُكْها شَقْفة؟"
-  en: "Slice it thin or leave it as a piece?"
-  transliteration: "aqatti'ha rfi' walla atrukha sha'fe?"
-  ru: "Нарезать тонко или оставить куском?"
-
-- ar: "لَوْ سَمَحْت قَطِّع هالشَّقْفة أَرْفَع"
-  en: "Please slice this piece thinner"
-  transliteration: "law samaht qatti' ha-sh-sha'fe arfa'"
-  ru: "Пожалуйста нарежьте этот кусок тоньше"
-
-- ar: "تاريخ الانْتِهاء لَـتْمَنْطَعْشَر الشَّهْر"
-  en: "Expiry date until the 18th"
-  transliteration: "tarikh il-intiha la-tmantashar ish-shahir"
-  ru: "Срок годности до 18 числа"
-
-- ar: "المُنْتَج بْيِضَلّ إثْنَعْشَر يَوْم كَمان"
-  en: "The product is good for 12 more days"
-  transliteration: "il-muntaj bidall itna'shar yom kaman"
-  ru: "Продукт годен еще 12 дней"
-
-- ar: "هاد الجِّبْنة صالْحة لَـخَمْسة وَعِشْرين الشَّهْر"
-  en: "This cheese is good until the 25th"
-  transliteration: "had il-jibne salha la-khamse w 'ishrin ish-shahir"
-  ru: "Этот сыр годен до 25 числа"
-
-- ar: "عْطيني ثْلاثْمِيّة غْرام مِن أَطْزَج جِبْنة"
-  en: "Give me 300 grams of the freshest cheese"
-  transliteration: "'tini tlat-miyye ghram min atzaz jibne"
-  ru: "Дайте 300 грамм самого свежего сыра"
-
-- ar: "هاد الحَليب أَرْخَص، بَسّ بْيِخْلَص بُكْرا"
-  en: "This milk is cheaper but expires tomorrow"
-  transliteration: "had il-halib arkhas, bass byikhlas bukra"
-  ru: "Это молоко дешевле, но завтра истекает"
-
-- ar: "الخُبِز مِن طْحين قَمْح كامِل بِالقِسِم أَرْبَعْطَعْشَر"
-  en: "Wholemeal bread is in section 14"
-  transliteration: "il-khubiz min thin qamh kamil bil-qisim arba'tashar"
-  ru: "Хлеб из цельной муки в 14 секции"
-
-- ar: "الرَّغيف الكْبير سَبْعْمِيّة وَخَمْسين غْرام حَقّه تْلَطَّعْشَر لِيرة"
-  en: "The big loaf 750 grams costs 13 lira"
-  transliteration: "ir-rghif il-kbir saba'-miyye w khamsin ghram ha''o tlatashar lira"
-  ru: "Большой батон 750 грамм стоит 13 лир"
-
-- ar: "الرَّغيف الصْغير أَرْبَعْمِيّة غْرام حَقّه تِسَع لِيرة"
-  en: "The small loaf 400 grams costs 9 lira"
-  transliteration: "ir-rghif is-sghir arba'-miyye ghram ha''o tisa' lira"
-  ru: "Маленький батон 400 грамм стоит 9 лир"
-
-- ar: "كيلو تُفّاح حَقّه إثْنَعْشَر لِيرة"
-  en: "A kilo of apples costs 12 lira"
-  transliteration: "kilo tiffah ha''o itna'shar lira"
-  ru: "Килограмм яблок стоит 12 лир"
-
-- ar: "التُّفّاح وَالخُبِز مَع بَعَض واحَد وَعِشْرين لِيرة"
-  en: "Apples and bread together are 21 lira"
-  transliteration: "it-tiffah wil-khubiz ma' ba'ad wahed w 'ishrin lira"
-  ru: "Яблоки и хлеб вместе 21 лира"
-
-- ar: "المَجْموع سَبْعة وَتْمانين لِيرة"
-  en: "The total is 87 lira"
-  transliteration: "il-majmu' saba' w tmanin lira"
-  ru: "Общая сумма покупок 87 лир"
-
-- ar: "بِطاقْتي ما عَم بِتْمْرُق"
-  en: "My card is not going through"
-  transliteration: "bita'ti ma 'am bitmru'"
-  ru: "Моя карта почему-то не проходит"
-
-- ar: "جَرِّب تِمْرُق البِطاقة كَمان مَرّة"
-  en: "Try to swipe the card again"
-  transliteration: "jarrib timru' il-bitaqa kaman marra"
-  ru: "Попробуйте провести карту еще раз"
-
-- ar: "فيني أُقْسُم المَبْلَغ عَلى دَفْعَتَيْن؟"
-  en: "Can I split the amount into two payments?"
-  transliteration: "fini aqsum il-mablagh 'a daf'atein?"
-  ru: "Можно разбить сумму на два платежа?"
-
-- ar: "أَرْبَعين لِيرة كاش وَسَبْعة وَأَرْبَعين بِالبِطاقة"
-  en: "40 lira cash and 47 by card"
-  transliteration: "arba'in lira cash w saba' w arba'in bil-bitaqa"
-  ru: "40 лир наличными и 47 картой"
-
-- ar: "الخَصِم إثْنَعْشَر لِيرة ما نِزِل"
-  en: "The 12 lira discount didn't apply"
-  transliteration: "il-khusum itna'shar lira ma nizil"
-  ru: "Скидка в 12 лир не прошла"
+  - ar: "هاد الجِّبْنة أَرْخَص بِـعَشَر لِيرة"
+    en: "This cheese is cheaper by 10 lira"
+    transliteration: "had il-jibne arkhas bi-'ashar lira"
+    ru: "Этот сыр дешевле на 10 лир"
+  - ar: "هاديك الجِّبْنة أَغْلى بِـإثْنَعْشَر لِيرة"
+    en: "That cheese is more expensive by 12 lira"
+    transliteration: "hadik il-jibne aghla bi-itna'shar lira"
+    ru: "Тот сыр дороже на 12 лир"
+  - ar: "إِوْزِنّي مِيّة وَخَمْسين غْرام جِبْنة"
+    en: "Weigh 150 grams of cheese for me"
+    transliteration: "wzinni miyye w khamsin ghram jibne"
+    ru: "Взвесьте мне 150 грамм сыра"
+  - ar: "إِوْزِنّي ميتَيْن وَخَمْسين غْرام مْرْتَدَلّا لَوْ سَمَحْت"
+    en: "Weigh 250 grams of ham please"
+    transliteration: "wzinni mitein w khamsin ghram murtadella law samaht"
+    ru: "Взвесьте 250 грамм ветчины пожалуйста"
+  - ar: "أَقَطِّعْها رْفيع وَلّا أُتْرُكْها شَقْفة؟"
+    en: "Slice it thin or leave it as a piece?"
+    transliteration: "aqatti'ha rfi' walla atrukha sha'fe?"
+    ru: "Нарезать тонко или оставить куском?"
+  - ar: "لَوْ سَمَحْت قَطِّع هالشَّقْفة أَرْفَع"
+    en: "Please slice this piece thinner"
+    transliteration: "law samaht qatti' ha-sh-sha'fe arfa'"
+    ru: "Пожалуйста нарежьте этот кусок тоньше"
+  - ar: "تاريخ الانْتِهاء لَـتْمَنْطَعْشَر الشَّهْر"
+    en: "Expiry date until the 18th"
+    transliteration: "tarikh il-intiha la-tmantashar ish-shahir"
+    ru: "Срок годности до 18 числа"
+  - ar: "المُنْتَج بْيِضَلّ إثْنَعْشَر يَوْم كَمان"
+    en: "The product is good for 12 more days"
+    transliteration: "il-muntaj bidall itna'shar yom kaman"
+    ru: "Продукт годен еще 12 дней"
+  - ar: "هاد الجِّبْنة صالْحة لَـخَمْسة وَعِشْرين الشَّهْر"
+    en: "This cheese is good until the 25th"
+    transliteration: "had il-jibne salha la-khamse w 'ishrin ish-shahir"
+    ru: "Этот сыр годен до 25 числа"
+  - ar: "عْطيني ثْلاثْمِيّة غْرام مِن أَطْزَج جِبْنة"
+    en: "Give me 300 grams of the freshest cheese"
+    transliteration: "'tini tlat-miyye ghram min atzaz jibne"
+    ru: "Дайте 300 грамм самого свежего сыра"
+  - ar: "هاد الحَليب أَرْخَص، بَسّ بْيِخْلَص بُكْرا"
+    en: "This milk is cheaper but expires tomorrow"
+    transliteration: "had il-halib arkhas, bass byikhlas bukra"
+    ru: "Это молоко дешевле, но завтра истекает"
+  - ar: "هاد الحَليب ثْلاثة بِالمِيّة دَسَم"
+    en: "This milk is 3% fat"
+    transliteration: "had il-halib tlate bil-miyye dasam"
+    ru: "Это молоко 3 процента жирности"
+  - ar: "بَدّي حَليب بِدون لاكْتوز لَوْ سَمَحْت"
+    en: "I want milk without lactose please"
+    transliteration: "baddi halib bidun laktuz law samaht"
+    ru: "Мне молоко без лактозы, пожалуйста"
+  - ar: "عْطيني جِبْنة بَلا مِلِح قَليل الدَّسَم"
+    en: "Give me cheese without salt, low fat"
+    transliteration: "'tini jibne bala milih qalil id-dasam"
+    ru: "Дай мне сыр без соли, маложирный"
+  - ar: "في خُبِز بِدون سُكَّر لَوْ سَمَحْت؟"
+    en: "Is there bread without sugar please?"
+    transliteration: "fi khubiz bidun sukkar law samaht?"
+    ru: "Есть хлеб без сахара, пожалуйста?"
+  - ar: "هاد الخُبِز بَلا غْلوتِن لَوْ سَمَحْت؟"
+    en: "Is this bread without gluten please?"
+    transliteration: "had il-khubiz bala ghlutin law samaht?"
+    ru: "Этот хлеб без глютена, пожалуйста?"
+  - ar: "هاد الحَليب كامِل الدَّسَم، هاديك قَليل الدَّسَم"
+    en: "This milk is full fat, that one is low fat"
+    transliteration: "had il-halib kamil id-dasam, hadik qalil id-dasam"
+    ru: "Это молоко цельное, а то — маложирное"
+  - ar: "الخَصِم عَشَرَة بِالمِيّة عَلى الجِّبْنة"
+    en: "The discount is 10% on cheese"
+    transliteration: "il-khusum 'ashara bil-miyye 'al-jibne"
+    ru: "Скидка 10 процентов на сыр"
+  - ar: "في عَرْض عَلى الحَليب اليَوْم؟"
+    en: "Is there an offer on milk today?"
+    transliteration: "fi 'ard 'al-halib il-yom?"
+    ru: "Сегодня на молоко есть акция?"
+  - ar: "كَم بِالمِيّة دَسَم هالجِّبْنة لَوْ سَمَحْت؟"
+    en: "What percent fat is this cheese please?"
+    transliteration: "kam bil-miyye dasam hal-jibne law samaht?"
+    ru: "Сколько процентов жирности в этом сыре, пожалуйста?"
 
 words:
-- en: cheese
-  ar: جِبْنة
-  transliteration: "jibne"
-  ru: сыр
+  - en: cheese
+    ar: جِبْنة
+    transliteration: "jibne"
+    ru: сыр
 
-- en: weigh for me
-  ar: إِوْزِنّي
-  transliteration: "wzinni"
-  ru: взвесь мне
+  - en: weigh for me
+    ar: إِوْزِنّي
+    transliteration: "wzinni"
+    ru: взвесь мне
 
-- en: to slice
-  ar: قَطَّع
-  transliteration: "qatta'"
-  ru: нарезать
+  - en: to slice
+    ar: قَطَّع
+    transliteration: "qatta'"
+    ru: нарезать
 
-- en: thin
-  ar: رْفيع
-  transliteration: "rfi'"
-  ru: тонкий
+  - en: thin
+    ar: رْفيع
+    transliteration: "rfi'"
+    ru: тонкий
 
-- en: thinner
-  ar: أَرْفَع
-  transliteration: "arfa'"
-  ru: тоньше
+  - en: thinner
+    ar: أَرْفَع
+    transliteration: "arfa'"
+    ru: тоньше
 
-- en: piece / chunk
-  ar: شَقْفة
-  transliteration: "sha'fe"
-  ru: кусок
+  - en: piece
+    ar: شَقْفة
+    transliteration: "sha'fe"
+    ru: кусок
 
-- en: expiry date
-  ar: تاريخ الانْتِهاء
-  transliteration: "tarikh il-intiha"
-  ru: срок годности
+  - en: expiry date
+    ar: تاريخ الانْتِهاء
+    transliteration: "tarikh il-intiha"
+    ru: срок годности
 
-- en: product
-  ar: مُنْتَج
-  transliteration: "muntaj"
-  ru: продукт
+  - en: product
+    ar: مُنْتَج
+    transliteration: "muntaj"
+    ru: продукт
 
-- en: to remain good
-  ar: بْيِضَلّ
-  transliteration: "bidall"
-  ru: оставаться годным
+  - en: to remain good
+    ar: بْيِضَلّ
+    transliteration: "bidall"
+    ru: оставаться годным
 
-- en: to expire
-  ar: بْيِخْلَص
-  transliteration: "byikhlas"
-  ru: истекать
+  - en: to expire
+    ar: بْيِخْلَص
+    transliteration: "byikhlas"
+    ru: истекать
 
-- en: flour
-  ar: طْحين
-  transliteration: "T-hin"
-  ru: мука
+  - en: ham
+    ar: مْرْتَدَلّا
+    transliteration: "murtadella"
+    ru: ветчина
 
-- en: wheat
-  ar: قَمْح
-  transliteration: "qamh"
-  ru: пшеница
+  - en: freshest
+    ar: أَطْزَج
+    transliteration: "atzaz"
+    ru: самый свежий
 
-- en: whole
-  ar: كامِل
-  transliteration: "kamil"
-  ru: цельный
+  - en: good (feminine)
+    ar: صالْحة
+    transliteration: "salha"
+    ru: годна
 
-- en: section
-  ar: قِسِم
-  transliteration: "qisim"
-  ru: секция
+  - en: percent
+    ar: بِالمِيّة
+    transliteration: "bil-miyye"
+    ru: процент
 
-- en: loaf
-  ar: رَغيف
-  transliteration: "rghif"
-  ru: батон
+  - en: fat
+    ar: دَسَم
+    transliteration: "dasam"
+    ru: жирность, жир
 
-- en: its price
-  ar: حَقّه
-  transliteration: "ha''o"
-  ru: его цена
+  - en: low fat
+    ar: قَليل الدَّسَم
+    transliteration: "qalil id-dasam"
+    ru: маложирный
 
-- en: total
-  ar: مَجْموع
-  transliteration: "majmu'"
-  ru: общая сумма
+  - en: full fat
+    ar: كامِل الدَّسَم
+    transliteration: "kamil id-dasam"
+    ru: цельный, полной жирности
 
-- en: card
-  ar: بِطاقة
-  transliteration: "bitaqa"
-  ru: карта
+  - en: without (colloquial)
+    ar: بَلا
+    transliteration: "bala"
+    ru: без, лишённый (разг)
 
-- en: to not go through (card)
-  ar: ما عَم بِتْمْرُق
-  transliteration: "ma 'am bitmru'"
-  ru: не проходит
+  - en: offer
+    ar: عَرْض
+    transliteration: "'ard"
+    ru: акция, предложение
 
-- en: try
-  ar: جَرِّب
-  transliteration: "jarrib"
-  ru: попробуй
+  - en: ten
+    ar: عَشَر
+    transliteration: "'ashar"
+    ru: десять
 
-- en: to split
-  ar: أُقْسُم
-  transliteration: "aqsum"
-  ru: разбить / разделить
+  - en: twelve
+    ar: إثْنَعْشَر
+    transliteration: "itna'shar"
+    ru: двенадцать
 
-- en: amount
-  ar: مَبْلَغ
-  transliteration: "mablagh"
-  ru: сумма
+  - en: eighteen
+    ar: تْمَنْطَعْشَر
+    transliteration: "tmantashar"
+    ru: восемнадцать
 
-- en: payment
-  ar: دَفْعة
-  transliteration: "daf'a"
-  ru: платеж
+  - en: twenty-five
+    ar: خَمْسة وَعِشْرين
+    transliteration: "khamse w 'ishrin"
+    ru: двадцать пять
 
-- en: two payments
-  ar: دَفْعَتَيْن
-  transliteration: "daf'atein"
-  ru: два платежа
+  - en: three
+    ar: ثْلاثة
+    transliteration: "tlate"
+    ru: три
 
-- en: to not apply (discount)
-  ar: ما نِزِل
-  transliteration: "ma nizil"
-  ru: не прошла
+  - en: one hundred
+    ar: مِيّة
+    transliteration: "miyye"
+    ru: сто
 
-- en: to pay
-  ar: دَفَع
-  transliteration: "dafa'"
-  ru: заплатил
+  - en: fifty
+    ar: خَمْسين
+    transliteration: "khamsin"
+    ru: пятьдесят
 
-- en: ten
-  ar: عَشَر
-  transliteration: "'ashar"
-  ru: десять
+  - en: two hundred
+    ar: ميتَيْن
+    transliteration: "mitein"
+    ru: двести
 
-- en: twelve
-  ar: إثْنَعْشَر
-  transliteration: "itna'shar"
-  ru: двенадцать
+  - en: three hundred
+    ar: ثْلاثْمِيّة
+    transliteration: "tlat-miyye"
+    ru: триста
 
-- en: eighteen
-  ar: تْمَنْطَعْشَر
-  transliteration: "tmantashar"
-  ru: восемнадцать
-
-- en: fourteen
-  ar: أَرْبَعْطَعْشَر
-  transliteration: "arba'tashar"
-  ru: четырнадцать
-
-- en: twenty-five
-  ar: خَمْسة وَعِشْرين
-  transliteration: "khamse w 'ishrin"
-  ru: двадцать пять
-
-- en: sixty-five
-  ar: خَمْسة وَسِتّين
-  transliteration: "khamse w sittin"
-  ru: шестьдесят пять
-
-- en: two hundred
-  ar: ميتَيْن
-  transliteration: "mitein"
-  ru: двести
-
-- en: three hundred
-  ar: ثْلاثْمِيّة
-  transliteration: "tlat-miyye"
-  ru: триста
-
-- en: four hundred
-  ar: أَرْبَعْمِيّة
-  transliteration: "arba'-miyye"
-  ru: четыреста
-
-- en: forty
-  ar: أَرْبَعين
-  transliteration: "arba'in"
-  ru: сорок
-
-- en: forty-seven
-  ar: سَبْعة وَأَرْبَعين
-  transliteration: "saba' w arba'in"
-  ru: сорок семь
-
-- en: eighty-seven
-  ar: سَبْعة وَتْمانين
-  transliteration: "saba' w tmanin"
-  ru: восемьдесят семь

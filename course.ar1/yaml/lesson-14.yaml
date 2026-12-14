@@ -1,304 +1,331 @@
-id: on_road_1
+id: supermarket_2
 name:
-  en: Cars and traffic
-  ru: Автомобили и дорожное движение
+  en: At the cash-desk
+  ru: На кассе
 
 explanations:
   en: |
     ### Short notes about this topic
 
-    **Msakkra 'alayya** ('''مْسَكْرَة عَلَيَّ'''): Literally means "closed upon me". This is the exact phrase used when another vehicle double-parks or blocks your car in.
+    **Total and price.** 
+    '''المَجْموع''' **il-majmu'** = the total.
+    '''حَقّه''' **ha''o** = its price. 
+    You pay with: '''دَفَع بِالبِطاقة''' **dafa' bil-bitaqa** — paid by card, '''دَفَع كاش''' **dafa' cash** — paid cash.
 
-    **Kan rah...** ('''كَان رَاح'''): A very handy construction for "almost [happened]". Combined with a verb, e.g., __kan rah yidribni__ = "he was going to hit me" / "he almost hit me".
+    **Card does not go through.**
+    '''بِطاقْتي ما عَم بِتْمْرُق''' **bita'ti ma 'am bitmru'** — my card is not going through.
+    The answer in the shop is: '''جَرِّب تِمْرُق البِطاقة كَمان مَرّة''' **jarrib timru' il-bitaqa kaman marra** — try to swipe the card one more time.
 
-    **Saff** ('''صَفّ'''): In the Levant, "to park a car" is expressed with the verb __saff__ (literally "to align/line up"), rather than formal terms. A parking space is a __mawqif__.
+    **Split the amount.**
 
-    **Awlawiyya** ('''أَوْلَوِيَّة'''): Meaning "priority/right of way". At roundabouts (__dawwar__) or unmarked intersections, you can say __'indi al-awlawiyya__ ("I have the right of way").
+    '''فيني أُقْسُم المَبْلَغ عَلى دَفْعَتَيْن؟''' **fini aqsum il-mablagh 'a daf'atein?** — can I split the amount into two payments?
+    Model answer: '''أَرْبَعين لِيرة كاش وَسَبْعة وَأَرْبَعين بِالبِطاقة''' **arba'in lira cash w saba' w arba'in bil-bitaqa** — 40 lira cash and 47 by card.
+
+    **Discount did not apply.**
+    '''الخَصِم ما نِزِل''' **il-khusum ma nizil** — the discount did not come down / did not apply.
+    '''الخَصِم''' **il-khusum** you already know, here only the verb part is new: '''ما نِزِل''' **ma nizil**.
+
+    **Bag and receipt.**
+    '''بَلا كيس''' **bala kis** — without a bag,
+    '''بَدَّك الفاتورة؟''' **baddak il-fatura?** — do you want the receipt?
+    '''صُنْدوق''' **sandu'** is the cash register itself, the place where you pay.
 
   ru: |
-    ### Краткие заметки по этой теме
+    ### Коротко о теме
 
-    **Msakkra 'alayya** ('''مْسَكْرَة عَلَيَّ'''): Дословно «закрыта на меня». Идеальная фраза для ситуации, когда кто-то подпёр вашу машину или заблокировал выезд.
+    **Итого и цена.**
+    '''المَجْموع''' **il-majmu'** — итого.
+    '''حَقّه''' **ha''o** — его цена.
+    Платим так: '''دَفَع بِالبِطاقة''' **dafa' bil-bitaqa** — заплатил картой, '''دَفَع كاش''' **dafa' cash** — заплатил наличными.
 
-    **Kan rah...** ('''كَان رَاح'''): Полезнейшая конструкция для значения «чуть не [случилось]». Например: __kan rah yidribni__ — «он чуть не врезался в меня».
+    **Карта не проходит.**
+    '''بِطاقْتي ما عَم بِتْمْرُق''' **bita'ti ma 'am bitmru'** — моя карта не проходит.
+    Ответ в магазине: '''جَرِّب تِمْرُق البِطاقة كَمان مَرّة''' **jarrib timru' il-bitaqa kaman marra** — попробуйте провести карту ещё раз.
 
-    **Saff** ('''صَفّ'''): В разговорном левантийском парковка машины выражается глаголом __saff__ (дословно «ставить в ряд»). Парковочное место — __mawqif__.
+    **Разбить сумму.**
+    '''فيني أُقْسُم المَبْلَغ عَلى دَفْعَتَيْن؟''' **fini aqsum il-mablagh 'a daf'atein?** — можно разбить сумму на два платежа?
+    Модель ответа: '''أَرْبَعين لِيرة كاش وَسَبْعة وَأَرْبَعين بِالبِطاقة''' **arba'in lira cash w saba' w arba'in bil-bitaqa** — 40 лир наличными и 47 картой.
 
-    **Awlawiyya** ('''أَوْلَوِيَّة'''): Означает «приоритет / преимущество на дороге». На кольце (__dawwar__) или перекрёстке фраза __'indi al-awlawiyya__ («у меня преимущество») поможет обозначить право проезда.
+    **Скидка не прошла.**
+    '''الخَصِم ما نِزِل''' **il-khusum ma nizil** — скидка не «спустилась» / не прошла.
+    '''الخَصِم''' **il-khusum** ты уже знаешь, здесь новое только '''ما نِزِل''' **ma nizil**.
+
+    **Пакет и чек.**
+    '''بَلا كيس''' **bala kis** — без пакета,
+    '''بَدَّك الفاتورة؟''' **baddak il-fatura?** — тебе нужен чек?
+    '''صُنْدوق''' **sandu'** — сама касса, место, где платят.
 
 story:
   en:
-    - ar: يَا زَلَمَة، تَطَّلَّع! هَاي السَّيَّارَة مْسَكْرَة عَلَيَّ، مِش قَادِر أَاْخُذ سَيَّارْتِي.
-      en: Man, look! This car is blocking me, I can't get my car out.
-      transliteration: "Ya zalame, tittalla'! Hay as-sayyara msakkra 'alayya, mish qadir akhud sayyarti."
+  - ar: رامي راح عَالصُّنْدوق مَع الجِّبْنة وَالحَليب
+    en: Rami went to the cash register with the cheese and the milk.
+    transliteration: "rami rah 'as-sandu' ma' il-jibne wil-halib"
 
-    - ar: شُو هَالْبَهْدَلَة! إِذَا مَا بْيِجِي هَلَّأ، بَدِّي أَتَّصِل بِالشُّرْطَة.
-      en: What a mess! If he doesn't come now, I will call the police.
-      transliteration: "Shu hal-bahdala! Idha ma byiji halla', biddi attasil bish-shurta."
+  - ar: المَجْموع طِلِع سَبْعة وَتْمانين لِيرة
+    en: The total came to 87 lira.
+    transliteration: "il-majmu' tili' saba' w tmanin lira"
 
-    - ar: صَبْرَك شْوَيّ، صَاحِبْهَا بِالصَّيْدَلِيَّة. لَفّ مِن هُونِك وِصَفّ عَالْمَوْقِف.
-      en: Be patient, its owner is in the pharmacy. Turn from over there and park in the parking spot.
-      transliteration: "Sabrak shwayy, sahibha bis-saydaliyya. Laff min honik w-saff 'al-mawqif."
+  - ar: قال الخَصِم ما نِزِل
+    en: He said the discount did not apply.
+    transliteration: "al il-khusum ma nizil"
 
-    - ar: طَيِّب، كَان رَاح يِضْرِبْنِي قَبْل شْوَيّ عَ الدَّوَّار! الشََّارِع مَلْيَان جُنُون.
-      en: Okay, but he almost hit me earlier at the roundabout! The street is full of madness.
-      transliteration: "Tayyib, kan rah yidribni qabl shwayy 'ad-dawwar! Ash-shari' malyan junun."
+  - ar: بِطاقْتو ما عَم بِتْمْرُق، جَرِّب كَمان مَرّة
+    en: His card is not going through, try one more time.
+    transliteration: "bita'to ma 'am bitmru', jarrib kaman marra"
+
+  - ar: قال فيني أُقْسُم المَبْلَغ عَلى دَفْعَتَيْن؟
+    en: He said can I split the amount into two payments?
+    transliteration: "al fini aqsum il-mablagh 'a daf'atein?"
+
+  - ar: دَفَع أَرْبَعين لِيرة كاش وَسَبْعة وَأَرْبَعين بِالبِطاقة
+    en: He paid 40 lira cash and 47 by card.
+    transliteration: "dafa' arba'in lira cash w saba' w arba'in bil-bitaqa"
+
+  - ar: أَخَذ الكيس وَالفاتورة وَرَوَّح عَالبَيْت مَبْسوط
+    en: He took the bag and the receipt and went home happy.
+    transliteration: "akhad il-kis wil-fatura w rawwah 'al-beit mabsut"
+
 
   ru:
-    - ar: يَا زَلَمَة، تَطَّلَّع! هَاي السَّيَّارَة مْسَكْرَة عَلَيَّ، مِش قَادِر أَاْخُذ سَيَّارْتِي.
-      ru: Дружище, посмотри! Эта машина заблокировала меня, я не могу выехать.
-      transliteration: "Ya zalame, tittalla'! Hay as-sayyara msakkra 'alayya, mish qadir akhud sayyarti."
+  - ar: رامي راح عَالصُّنْدوق مَع الجِّبْنة وَالحَليب
+    ru: Рами пошел на кассу с сыром и молоком
+    transliteration: "rami rah 'as-sandu' ma' il-jibne wil-halib"
 
-    - ar: شُو هَالْبَهْدَلَة! إِذَا مَا بْيِجِي هَلَّأ، بَدِّي أَتَّصِل بِالشُّرْطَة.
-      ru: Что за безобразие! Если он сейчас не прийдёт, я вызову полицию.
-      transliteration: "Shu hal-bahdala! Idha ma byiji halla', biddi attasil bish-shurta."
+  - ar: المَجْموع طِلِع سَبْعة وَتْمانين لِيرة
+    ru: Итого вышло 87 лир
+    transliteration: "il-majmu' tili' saba' w tmanin lira"
 
-    - ar: صَبْرَك شْوَيّ، صَاحِبْهَا بِالصَّيْدَلِيَّة. لَفّ مِن هُونِك وِصَفّ عَالْمَوْقِف.
-      ru: Потерпи немного, хозяин в аптеке. Поверни вон там и припаркуйся на парковке.
-      transliteration: "Sabrak shwayy, sahibha bis-saydaliyya. Laff min honik w-saff 'al-mawqif."
+  - ar: قال الخَصِم ما نِزِل
+    ru: Сказал, что скидка не прошла
+    transliteration: "al il-khusum ma nizil"
 
-    - ar: طَيِّب، كَان رَاح يِضْرِبْنِي قَبْل شْوَيّ عَ الدَّوَّار! الشََّارِع مَلْيَان جُنُون.
-      ru: Ладно, но он чуть не стукнул меня чуть раньше на кольце! На улице полный беспредел.
-      transliteration: "Tayyib, kan rah yidribni qabl shwayy 'ad-dawwar! Ash-shari' malyan junun."
+  - ar: بِطاقْتو ما عَم بِتْمْرُق، جَرِّب كَمان مَرّة
+    ru: Его карта не проходит, попробуйте ещё раз
+    transliteration: "bita'to ma 'am bitmru', jarrib kaman marra"
+
+  - ar: قال فيني أُقْسُم المَبْلَغ عَلى دَفْعَتَيْن؟
+    ru: "Сказал: можно разбить сумму на два платежа?"
+    transliteration: "al fini aqsum il-mablagh 'a daf'atein?"
+
+  - ar: دَفَع أَرْبَعين لِيرة كاش وَسَبْعة وَأَرْبَعين بِالبِطاقة
+    ru: Заплатил 40 лир наличными и 47 картой
+    transliteration: "dafa' arba'in lira cash w saba' w arba'in bil-bitaqa"
+
+  - ar: أَخَذ الكيس وَالفاتورة وَرَوَّح عَالبَيْت مَبْسوط
+    ru: Взял пакет и чек и довольный пошел домой
+    transliteration: "akhad il-kis wil-fatura w rawwah 'al-beit mabsut"
 
 sentences:
-- en: this car blocked me
-  ar: هَاي السَّيَّارَة مْسَكْرَة عَلَيَّ
-  transliteration: "hay as-sayyara msakkra 'alayya"
-  ru: эта машина заблокировала меня
 
-- en: i will call the police now
-  ar: هَلَّأ بَدِّي أَتَّصِل بِالشُّرْطَة
-  transliteration: "halla' biddi attasil bish-shurta"
-  ru: я сейчас вызову полицию
-
-- en: look where you are driving
-  ar: تَطَّلَّع وِين عَمْ تْسُوق
-  transliteration: "tittalla' wen 'am tsut"
-  ru: смотри куда едешь
-
-- en: let me pass i have the right of way
-  ar: مَرِّقْنِي أَنَا عِنْدِي الأَوْلَوِيَّة
-  transliteration: "marriqni ana 'indi al-awlawiyya"
-  ru: пропусти меня у меня преимущество
-
-- en: drive faster do not hold everyone up
-  ar: سُوق أَسْرَع لا تْعَطِّل الْكُلّ
-  transliteration: "suq asra' la t'attil il-kull"
-  ru: проезжай быстрее не задерживай всех
-
-- en: he almost hit me
-  ar: كَان رَاح يِضْرِبْنِي
-  transliteration: "kan rah yidribni"
-  ru: он чуть не стукнул меня
-
-- en: his tire went flat
-  ar: عَجَلْتُو بَنَشَرَت
-  transliteration: "'ajalto banasharat"
-  ru: у него спустило колесо
-
-- en: turn right at the intersection
-  ar: لَفّ يَمِين عَ التَّقَاطُع
-  transliteration: "laff yamin 'at-taqatu'"
-  ru: поверни направо на перекрёстке
-
-- en: stop at the red traffic light
-  ar: إِقَف عَ الإِشَارَة الْحَمْرَا
-  transliteration: "iqaf 'al-ishara il-hamra"
-  ru: остановись на красный светофор
-
-- en: slow down before the turn
-  ar: هَدِّي قَبْل اللَّفَّة
-  transliteration: "haddi qabl al-laffa"
-  ru: сбавь скорость перед поворотом
-
-- en: turn at the roundabout
-  ar: لَفّ عَ الدَّوَّار
-  transliteration: "laff 'ad-dawwar"
-  ru: поверни на круговом движении
-
-- en: the big truck is slow
-  ar: الشَّاحْنَة الْكْبِيرَة بَطِيئَة
-  transliteration: "ash-shahna il-kbira bati'a"
-  ru: большой грузовик медленный
-
-- en: watch out for the motorcycle
-  ar: دِير بَالَك مِن الْمُوتُور
-  transliteration: "dir balak min il-motor"
-  ru: берегись мотоцикла
-
-- en: the bicycle is on the right
-  ar: البِسْكِلِيت عَ الْيَمِين
-  transliteration: "al-bisklet 'al-yamin"
-  ru: велосипед справа
-
-- en: this parking is paid
-  ar: هَاد الْمَوْقِف بِمَصَارِي
-  transliteration: "had il-mawqif bi-masari"
-  ru: эта стоянка платная
-
-- en: is there a free parking spot here
-  ar: فِي مَوْقِف فَاضِي هُون؟
-  transliteration: "fi mawqif fadi hon?"
-  ru: здесь есть свободное парковочное место
-
-- en: entry is forbidden here
-  ar: الدُّخُول مَمْنُوع هُون
-  transliteration: "ad-dukhul mamnu' hon"
-  ru: въезд запрещён здесь
-
-- en: look at the road sign
-  ar: تَطَّلَّع عَ الِافْتَة الشََّارِع
-  transliteration: "tittalla' 'a-laftat ash-shari'"
-  ru: посмотри на дорожный указатель
-
-- en: fill it up full tank please
-  ar: فَلِّلْهَا لَوْ سَمَحْت
-  transliteration: "fallilha law samaht"
-  ru: заправь полный бак пожалуйста
-
-- en: where is the nearest gas station
-  ar: وِين أَقْرَب مَحَطَّة بَنْزِين؟
-  transliteration: "wen aqrab mahattat banzin?"
-  ru: где ближайшая заправка
-
-- en: please stop after the bus stop
-  ar: إِقَف لَوْ سَمَحْت بَعِد مَوْقِف الْبَاص
-  transliteration: "iqaf law samaht ba'id mawqif il-bas"
-  ru: останови пожалуйста после автобусной остановки
-
-- en: what is the direction of traffic on this street
-  ar: شُو اتِّجَاه السَّيْر بِهَاد الشََّارِع؟
-  transliteration: "shu ittijah as-sayr bi-had ash-shari'?"
-  ru: какое направление движения на этой улице
-
-- en: you are driving in the wrong direction
-  ar: عَمْ تْسُوق بِالاتِّجَاه الْغَلَط
-  transliteration: "'am tsuq bil-ittijah il-ghalat"
-  ru: ты едешь в неправильном направлении
+- ar: "الخُبِز مِن طْحين قَمْح كامِل بِالقِسِم أَرْبَعْطَعْشَر"
+  en: "Wholemeal bread is in section 14"
+  transliteration: "il-khubiz min thin qamh kamil bil-qisim arba'tashar"
+  ru: "Хлеб из цельной муки в 14 секции"
+- ar: "وين قِسِم الخُبِز لَوْ سَمَحْت؟"
+  en: "Where is the bread section please?"
+  transliteration: "wen qisim il-khubiz law samaht?"
+  ru: "Где секция хлеба, пожалуйста?"
+- ar: "قِسِم الأَلْبان هاد القِسِم الأَوَّل"
+  en: "The dairy section is this first section"
+  transliteration: "qisim il-alban had il-qisim il-awwal"
+  ru: "Молочная секция — это первая секция"
+- ar: "وين قِسِم الخُضْرة وَالفَواكِه لَوْ سَمَحْت؟"
+  en: "Where is the vegetables and fruits section please?"
+  transliteration: "wen qisim il-khudra wil-fawakeh law samaht?"
+  ru: "Где секция овощей и фруктов, пожалуйста?"
+- ar: "الخُبِز بِالقِسِم أَرْبَعْطَعْشَر، الجِّبْنة بِالقِسِم خَمْسة"
+  en: "Bread is in section 14, cheese is in section 5"
+  transliteration: "il-khubiz bil-qisim arba'tashar, il-jibne bil-qisim khamse"
+  ru: "Хлеб в 14 секции, сыр в 5 секции"
+- ar: "الرَّغيف الكْبير سَبْعْمِيّة وَخَمْسين غْرام حَقّه تْلَطَّعْشَر لِيرة"
+  en: "The big loaf 750 grams costs 13 lira"
+  transliteration: "ir-rghif il-kbir saba'-miyye w khamsin ghram ha''o tlatashar lira"
+  ru: "Большой батон 750 грамм стоит 13 лир"
+- ar: "الرَّغيف الصْغير أَرْبَعْمِيّة غْرام حَقّه تِسَع لِيرة"
+  en: "The small loaf 400 grams costs 9 lira"
+  transliteration: "ir-rghif is-sghir arba'-miyye ghram ha''o tisa' lira"
+  ru: "Маленький батон 400 грамм стоит 9 лир"
+- ar: "كيلو تُفّاح حَقّه إثْنَعْشَر لِيرة"
+  en: "A kilo of apples costs 12 lira"
+  transliteration: "kilo tiffah ha''o itna'shar lira"
+  ru: "Килограмм яблок стоит 12 лир"
+- ar: "التُّفّاح وَالخُبِز مَع بَعَض واحَد وَعِشْرين لِيرة"
+  en: "Apples and bread together are 21 lira"
+  transliteration: "it-tiffah wil-khubiz ma' ba'ad wahed w 'ishrin lira"
+  ru: "Яблоки и хлеб вместе 21 лира"
+- ar: "في عَرْض عَلى التُّفّاح اليَوْم؟"
+  en: "Is there an offer on apples today?"
+  transliteration: "fi 'ard 'at-tiffah il-yom?"
+  ru: "Сегодня на яблоки есть акция?"
+- ar: "المَجْموع سَبْعة وَتْمانين لِيرة"
+  en: "The total is 87 lira"
+  transliteration: "il-majmu' saba' w tmanin lira"
+  ru: "Общая сумма покупок 87 лир"
+- ar: "المَجْموع خَمْسة وَسِتّين لِيرة، دَفَعْت كاش"
+  en: "The total is 65 lira, I paid cash"
+  transliteration: "il-majmu' khamse w sittin lira, dafa't cash"
+  ru: "Итого 65 лир, заплатил наличными"
+- ar: "بِطاقْتي ما عَم بِتْمْرُق"
+  en: "My card is not going through"
+  transliteration: "bita'ti ma 'am bitmru'"
+  ru: "Моя карта почему-то не проходит"
+- ar: "جَرِّب تِمْرُق البِطاقة كَمان مَرّة"
+  en: "Try to swipe the card again"
+  transliteration: "jarrib timru' il-bitaqa kaman marra"
+  ru: "Попробуйте провести карту еще раз"
+- ar: "فيني أُقْسُم المَبْلَغ عَلى دَفْعَتَيْن؟"
+  en: "Can I split the amount into two payments?"
+  transliteration: "fini aqsum il-mablagh 'a daf'atein?"
+  ru: "Можно разбить сумму на два платежа?"
+- ar: "أَرْبَعين لِيرة كاش وَسَبْعة وَأَرْبَعين بِالبِطاقة"
+  en: "40 lira cash and 47 by card"
+  transliteration: "arba'in lira cash w saba' w arba'in bil-bitaqa"
+  ru: "40 лир наличными и 47 картой"
+- ar: "الخَصِم إثْنَعْشَر لِيرة ما نِزِل"
+  en: "The 12 lira discount didn't apply"
+  transliteration: "il-khusum itna'shar lira ma nizil"
+  ru: "Скидка в 12 лир не прошла"
+- ar: "بَدّي كيس كْبير لَوْ سَمَحْت"
+  en: "I want a big bag please"
+  transliteration: "baddi kis kbir law samaht"
+  ru: "Мне большой пакет, пожалуйста"
+- ar: "بَلا كيس، شُكْراً، مَعي كيس"
+  en: "Without a bag, thanks, I have a bag"
+  transliteration: "bala kis, shukran, ma'i kis"
+  ru: "Без пакета, спасибо, у меня есть пакет"
+- ar: "بَدَّك الفاتورة؟ أيْوة لَوْ سَمَحْت"
+  en: "Do you want the receipt? Yes, please"
+  transliteration: "baddak il-fatura? aywa, law samaht"
+  ru: "Вам нужен чек? Да, пожалуйста"
+- ar: "دَفَعْت بِالبِطاقة، وين الفاتورة لَوْ سَمَحْت؟"
+  en: "I paid by card, where is the receipt please?"
+  transliteration: "dafa't bil-bitaqa, wen il-fatura law samaht?"
+  ru: "Я заплатил картой, где чек, пожалуйста?"
 
 
 words:
 
-- en: intersection
-  ar: تَقَاطُع
-  transliteration: "taqatu'"
-  ru: перекрёсток
-- en: traffic light
-  ar: إِشَارَة
-  transliteration: "ishara"
-  ru: светофор
-- en: turn / bend
-  ar: لَفَّة
-  transliteration: "laffa"
-  ru: поворот
-- en: roundabout
-  ar: دَوَّار
-  transliteration: "dawwar"
-  ru: круговое движение
-- en: truck
-  ar: شَاحْنَة
-  transliteration: "shahna"
-  ru: грузовик
-- en: motorcycle
-  ar: مُوتُور
-  transliteration: "motor"
-  ru: мотоцикл
-- en: bicycle
-  ar: بِسْكِلِيت
-  transliteration: "bisklet"
-  ru: велосипед
-- en: parking / parking spot
-  ar: مَوْقِف
-  transliteration: "mawqif"
-  ru: парковка / парковочное место
-- en: paid parking
-  ar: مَوْقِف بِمَصَارِي
-  transliteration: "mawqif bi-masari"
-  ru: платная стоянка
-- en: entry forbidden
-  ar: الدُّخُول مَمْنُوع
-  transliteration: "ad-dukhul mamnu'"
-  ru: въезд запрещён
-- ar: إشارة مرور
-  en: road sign / traffic sign
-  transliteration: isharit murur
-  ru: дорожный знак
-- ar: إشارة تحديد السرعة
-  en: speed limit sign
-  transliteration: isharit tahdid is-sur'a
-  ru: знак ограничения скорости
-- en: full tank
-  ar: فُلّ
-  transliteration: "full"
-  ru: полный бак
-- en: gas station
-  ar: مَحَطَّة بَنْزِين
-  transliteration: "mahattat banzin"
-  ru: заправка
-
-- en: blocked / closed (f)
-  ar: مْسَكْرَة
-  transliteration: "msakkra"
-  ru: заблокированная / закрытая
-- en: right of way / priority
-  ar: أَوْلَوِيَّة
-  transliteration: "awlawiyya"
-  ru: преимущество / приоритет
-- en: tire
-  ar: عَجَلَة
-  transliteration: "'ajala"
-  ru: колесо / шина
-- en: flat tire / punctured
-  ar: بَنَشَرَت
-  transliteration: "banasharat"
-  ru: спустило (колесо) / прокололось
-- en: police
-  ar: شُرْطَة
-  transliteration: "shurta"
-  ru: полиция
-- en: he almost...
-  ar: كَان رَاح
-  transliteration: "kan rah"
-  ru: он чуть не...
-- en: drive! (to a man)
-  ar: سُوق (إِنْتَ)
-  transliteration: "suq"
-  ru: води! / едь! (м)
-- en: park! (to a man)
-  ar: صَفّ (إِنْتَ)
-  transliteration: "saff"
-  ru: припаркуйся! (м)
-- en: slow down! (to a man)
-  ar: هَدِّي
-  transliteration: "haddi"
-  ru: сбавь скорость! (м)
-- en: fill it up!
-  ar: فَلِّلْهَا
-  transliteration: "fallilha"
-  ru: заправь до полного!
-
-- en: bus stop
-  ar: مَوْقِف الْبَاص
-  transliteration: "mawqif il-bas"
-  ru: автобусная остановка
-
-- en: direction
-  ar: اتِّجَاه
-  transliteration: "ittijah"
-  ru: направление
-
-- en: traffic / movement
-  ar: سَيْر
-  transliteration: "sayr"
-  ru: движение (дорожное)
-
-- en: wrong / mistake
-  ar: غَلَط
-  transliteration: "ghalat"
-  ru: неправильный / ошибка
-
-- en: stop! (to a man)
-  ar: إِقَف
-  transliteration: "iqaf"
-  ru: остановись! (м)
+- en: flour
+  ar: طْحين
+  transliteration: "thin"
+  ru: мука
+- en: wheat
+  ar: قَمْح
+  transliteration: "qamh"
+  ru: пшеница
+- en: section
+  ar: قِسِم
+  transliteration: "qisim"
+  ru: секция
+- en: loaf
+  ar: رَغيف
+  transliteration: "rghif"
+  ru: батон
+- en: its price
+  ar: حَقّه
+  transliteration: "ha''o"
+  ru: его цена
+- en: together
+  ar: مَع بَعَض
+  transliteration: "ma' ba'ad"
+  ru: вместе
+- en: offer
+  ar: عَرْض
+  transliteration: "'ard"
+  ru: акция, предложение
+- en: total
+  ar: مَجْموع
+  transliteration: "majmu'"
+  ru: общая сумма
+- en: card
+  ar: بِطاقة
+  transliteration: "bitaqa"
+  ru: карта
+- en: to not go through (card)
+  ar: ما عَم بِتْمْرُق
+  transliteration: "ma 'am bitmru'"
+  ru: не проходит
+- en: try
+  ar: جَرِّب
+  transliteration: "jarrib"
+  ru: попробуй
+- en: one more time
+  ar: كَمان مَرّة
+  transliteration: "kaman marra"
+  ru: ещё раз
+- en: to split
+  ar: أُقْسُم
+  transliteration: "aqsum"
+  ru: разбить / разделить
+- en: amount
+  ar: مَبْلَغ
+  transliteration: "mablagh"
+  ru: сумма
+- en: payment
+  ar: دَفْعة
+  transliteration: "daf'a"
+  ru: платёж
+- en: two payments
+  ar: دَفْعَتَيْن
+  transliteration: "daf'atein"
+  ru: два платежа
+- en: to not apply (discount)
+  ar: ما نِزِل
+  transliteration: "ma nizil"
+  ru: не прошла
+- en: to pay
+  ar: دَفَع
+  transliteration: "dafa'"
+  ru: заплатил
+- en: bag
+  ar: كيس
+  transliteration: "kis"
+  ru: пакет
+- en: receipt
+  ar: فاتورة
+  transliteration: "fatura"
+  ru: чек
+- en: cash register
+  ar: صُنْدوق
+  transliteration: "sandu'"
+  ru: касса
+- en: fourteen
+  ar: أَرْبَعْطَعْشَر
+  transliteration: "arba'tashar"
+  ru: четырнадцать
+- en: seven hundred fifty
+  ar: سَبْعْمِيّة وَخَمْسين
+  transliteration: "saba'-miyye w khamsin"
+  ru: семьсот пятьдесят
+- en: thirteen
+  ar: تْلَطَّعْشَر
+  transliteration: "tlatashar"
+  ru: тринадцать
+- en: four hundred
+  ar: أَرْبَعْمِيّة
+  transliteration: "arba'-miyye"
+  ru: четыреста
+- en: nine
+  ar: تِسَع
+  transliteration: "tisa'"
+  ru: девять
+- en: twenty-one
+  ar: واحَد وَعِشْرين
+  transliteration: "wahed w 'ishrin"
+  ru: двадцать один
+- en: eighty-seven
+  ar: سَبْعة وَتْمانين
+  transliteration: "saba' w tmanin"
+  ru: восемьдесят семь
+- en: sixty-five
+  ar: خَمْسة وَسِتّين
+  transliteration: "khamse w sittin"
+  ru: шестьдесят пять
+- en: forty
+  ar: أَرْبَعين
+  transliteration: "arba'in"
+  ru: сорок
+- en: forty-seven
+  ar: سَبْعة وَأَرْبَعين
+  transliteration: "saba' w arba'in"
+  ru: сорок семь

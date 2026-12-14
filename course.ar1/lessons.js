@@ -4230,11 +4230,11 @@ The '''بِـ''' __bi-__ is important: it means by this amount.
 **Paying.** '''المَجْموع''' __il-majmu'__ = the total. '''حَقّه''' __ha''o__ = its price. '''بِالبِطاقة''' __bil-bitaqa__ = by card, '''كاش''' __cash__ = cash. If the card fails: '''بِطاقْتي ما عَم بِتْمْرُق''' __bita'ti ma 'am bitmru'__ — my card is not going through. If the discount didn't apply: '''الخَصِم ما نِزِل''' __il-khusum ma nizil__ — the discount didn't come down / didn't apply.
 `,
     "story": `##story-line## ''' رامي راح عالسّوبرماركت الصّبح بكّير@رامي راح عَالسّوبِرْمارْكِت الصُّبْح بَكّير ''' ##story-translation## Rami went to the supermarket early in the morning. ##story-transcr## rami rah 'as-supermarket is-subih bakkir
-##story-line## ''' أخذ ميتين غرام جبنة ورغيف خبز@أَخَذ ميتَيْن غْرام جِبْنة وَرَغيف خُبِز ''' ##story-translation## He took two hundred grams of cheese and a loaf of bread. ##story-transcr## akhad mitein ghram jibne w rghif khubiz
-##story-line## ''' الحليب كان أرخص بسّ قرّب يخلص@الحَليب كان أَرْخَص بَسّ قَرَّب يِخْلَص ''' ##story-translation## The milk was cheaper but it is about to expire. ##story-transcr## il-halib kan arkhas bass qarrab yikhlas
-##story-line## ''' سأل البيّاع عن تاريخ الجّبنة@سَأَل البَيّاع عَن تاريخ الجِّبْنة ''' ##story-translation## He asked the seller about the cheese date. ##story-transcr## sa'al il-bayya' 'an tarikh il-jibne
-##story-line## ''' المجموع طلع خمسة وستّين ليرة@المَجْموع طِلِع خَمْسة وَسِتّين لِيرة ''' ##story-translation## The total came to sixty-five lira. ##story-transcr## il-majmu' tili' khamse w sittin lira
-##story-line## ''' دفع بالبطاقة وروّح عالبيت مبسوط@دَفَع بِالبِطاقة وَرَوَّح عَالبَيْت مَبْسوط ''' ##story-translation## He paid by card and went home happy. ##story-transcr## dafa' bil-bitaqa w rawwah 'al-beit mabsut`,
+##story-line## ''' سأل عن حليب ثلاثة بالميّة دسم بدون لاكتوز@سَأَل عَن حَليب ثْلاثة بِالمِيّة دَسَم بِدون لاكْتوز ''' ##story-translation## He asked about milk with 3% fat without lactose. ##story-transcr## sa'al 'an halib tlate bil-miyye dasam bidun laktuz
+##story-line## ''' البيّاع قال في جبنة بلا ملح قليل الدّسم@البَيّاع قال في جِبْنة بَلا مِلِح قَليل الدَّسَم ''' ##story-translation## The seller said there is cheese without salt, low fat. ##story-transcr## il-bayya' al fi jibne bala milih qalil id-dasam
+##story-line## ''' قال إوزنّي ميتين غرام من هالجّبنة@قال إِوْزِنّي ميتَيْن غْرام مِن هالجِّبْنة ''' ##story-translation## He said weigh 200 grams of this cheese for me. ##story-transcr## al wzinni mitein ghram min hal-jibne
+##story-line## ''' سأل عن تاريخ الانتهاء والخصم بالميّة@سَأَل عَن تاريخ الانْتِهاء وَالخَصِم بِالمِيّة ''' ##story-translation## He asked about the expiry date and the discount in percent. ##story-transcr## sa'al 'an tarikh il-intiha wil-khusum bil-miyye
+##story-line## ''' أخذ الجّبنة والحليب وروّح عالبيت مبسوط@أَخَذ الجِّبْنة وَالحَليب وَرَوَّح عَالبَيْت مَبْسوط ''' ##story-translation## He took the cheese and the milk and went home happy. ##story-transcr## akhad il-jibne wil-halib w rawwah 'al-beit mabsut`,
     "sentences": [
       [
         "This cheese is cheaper by 10 lira",
@@ -4292,59 +4292,49 @@ The '''بِـ''' __bi-__ is important: it means by this amount.
         "had il-halib arkhas, bass byikhlas bukra"
       ],
       [
-        "Wholemeal bread is in section 14",
-        "الخبز من طحين قمح كامل بالقسم أربعطعشر@الخُبِز مِن طْحين قَمْح كامِل بِالقِسِم أَرْبَعْطَعْشَر",
-        "il-khubiz min thin qamh kamil bil-qisim arba'tashar"
+        "This milk is 3% fat",
+        "هاد الحليب ثلاثة بالميّة دسم@هاد الحَليب ثْلاثة بِالمِيّة دَسَم",
+        "had il-halib tlate bil-miyye dasam"
       ],
       [
-        "The big loaf 750 grams costs 13 lira",
-        "الرّغيف الكبير سبعميّة وخمسين غرام حقّه تلطّعشر ليرة@الرَّغيف الكْبير سَبْعْمِيّة وَخَمْسين غْرام حَقّه تْلَطَّعْشَر لِيرة",
-        "ir-rghif il-kbir saba'-miyye w khamsin ghram ha''o tlatashar lira"
+        "I want milk without lactose please",
+        "بدّي حليب بدون لاكتوز لو سمحت@بَدّي حَليب بِدون لاكْتوز لَوْ سَمَحْت",
+        "baddi halib bidun laktuz law samaht"
       ],
       [
-        "The small loaf 400 grams costs 9 lira",
-        "الرّغيف الصغير أربعميّة غرام حقّه تسع ليرة@الرَّغيف الصْغير أَرْبَعْمِيّة غْرام حَقّه تِسَع لِيرة",
-        "ir-rghif is-sghir arba'-miyye ghram ha''o tisa' lira"
+        "Give me cheese without salt, low fat",
+        "عطيني جبنة بلا ملح قليل الدّسم@عْطيني جِبْنة بَلا مِلِح قَليل الدَّسَم",
+        "'tini jibne bala milih qalil id-dasam"
       ],
       [
-        "A kilo of apples costs 12 lira",
-        "كيلو تفّاح حقّه إثنعشر ليرة@كيلو تُفّاح حَقّه إثْنَعْشَر لِيرة",
-        "kilo tiffah ha''o itna'shar lira"
+        "Is there bread without sugar please?",
+        "في خبز بدون سكّر لو سمحت؟@في خُبِز بِدون سُكَّر لَوْ سَمَحْت؟",
+        "fi khubiz bidun sukkar law samaht?"
       ],
       [
-        "Apples and bread together are 21 lira",
-        "التّفّاح والخبز مع بعض واحد وعشرين ليرة@التُّفّاح وَالخُبِز مَع بَعَض واحَد وَعِشْرين لِيرة",
-        "it-tiffah wil-khubiz ma' ba'ad wahed w 'ishrin lira"
+        "Is this bread without gluten please?",
+        "هاد الخبز بلا غلوتن لو سمحت؟@هاد الخُبِز بَلا غْلوتِن لَوْ سَمَحْت؟",
+        "had il-khubiz bala ghlutin law samaht?"
       ],
       [
-        "The total is 87 lira",
-        "المجموع سبعة وتمانين ليرة@المَجْموع سَبْعة وَتْمانين لِيرة",
-        "il-majmu' saba' w tmanin lira"
+        "This milk is full fat, that one is low fat",
+        "هاد الحليب كامل الدّسم، هاديك قليل الدّسم@هاد الحَليب كامِل الدَّسَم، هاديك قَليل الدَّسَم",
+        "had il-halib kamil id-dasam, hadik qalil id-dasam"
       ],
       [
-        "My card is not going through",
-        "بطاقتي ما عم بتمرق@بِطاقْتي ما عَم بِتْمْرُق",
-        "bita'ti ma 'am bitmru'"
+        "The discount is 10% on cheese",
+        "الخصم عشرة بالميّة على الجّبنة@الخَصِم عَشَرَة بِالمِيّة عَلى الجِّبْنة",
+        "il-khusum 'ashara bil-miyye 'al-jibne"
       ],
       [
-        "Try to swipe the card again",
-        "جرّب تمرق البطاقة كمان مرّة@جَرِّب تِمْرُق البِطاقة كَمان مَرّة",
-        "jarrib timru' il-bitaqa kaman marra"
+        "Is there an offer on milk today?",
+        "في عرض على الحليب اليوم؟@في عَرْض عَلى الحَليب اليَوْم؟",
+        "fi 'ard 'al-halib il-yom?"
       ],
       [
-        "Can I split the amount into two payments?",
-        "فيني أقسم المبلغ على دفعتين؟@فيني أُقْسُم المَبْلَغ عَلى دَفْعَتَيْن؟",
-        "fini aqsum il-mablagh 'a daf'atein?"
-      ],
-      [
-        "40 lira cash and 47 by card",
-        "أربعين ليرة كاش وسبعة وأربعين بالبطاقة@أَرْبَعين لِيرة كاش وَسَبْعة وَأَرْبَعين بِالبِطاقة",
-        "arba'in lira cash w saba' w arba'in bil-bitaqa"
-      ],
-      [
-        "The 12 lira discount didn't apply",
-        "الخصم إثنعشر ليرة ما نزل@الخَصِم إثْنَعْشَر لِيرة ما نِزِل",
-        "il-khusum itna'shar lira ma nizil"
+        "What percent fat is this cheese please?",
+        "كم بالميّة دسم هالجّبنة لو سمحت؟@كَم بِالمِيّة دَسَم هالجِّبْنة لَوْ سَمَحْت؟",
+        "kam bil-miyye dasam hal-jibne law samaht?"
       ]
     ],
     "words": [
@@ -4374,7 +4364,7 @@ The '''بِـ''' __bi-__ is important: it means by this amount.
         "arfa'"
       ],
       [
-        "piece / chunk",
+        "piece",
         "شقفة@شَقْفة",
         "sha'fe"
       ],
@@ -4399,19 +4389,249 @@ The '''بِـ''' __bi-__ is important: it means by this amount.
         "byikhlas"
       ],
       [
+        "ham",
+        "مرتدلّا@مْرْتَدَلّا",
+        "murtadella"
+      ],
+      [
+        "freshest",
+        "أطزج@أَطْزَج",
+        "atzaz"
+      ],
+      [
+        "good (feminine)",
+        "صالحة@صالْحة",
+        "salha"
+      ],
+      [
+        "percent",
+        "بالميّة@بِالمِيّة",
+        "bil-miyye"
+      ],
+      [
+        "fat",
+        "دسم@دَسَم",
+        "dasam"
+      ],
+      [
+        "low fat",
+        "قليل الدّسم@قَليل الدَّسَم",
+        "qalil id-dasam"
+      ],
+      [
+        "full fat",
+        "كامل الدّسم@كامِل الدَّسَم",
+        "kamil id-dasam"
+      ],
+      [
+        "without (colloquial)",
+        "بلا@بَلا",
+        "bala"
+      ],
+      [
+        "offer",
+        "عرض@عَرْض",
+        "'ard"
+      ],
+      [
+        "ten",
+        "عشر@عَشَر",
+        "'ashar"
+      ],
+      [
+        "twelve",
+        "إثنعشر@إثْنَعْشَر",
+        "itna'shar"
+      ],
+      [
+        "eighteen",
+        "تمنطعشر@تْمَنْطَعْشَر",
+        "tmantashar"
+      ],
+      [
+        "twenty-five",
+        "خمسة وعشرين@خَمْسة وَعِشْرين",
+        "khamse w 'ishrin"
+      ],
+      [
+        "three",
+        "ثلاثة@ثْلاثة",
+        "tlate"
+      ],
+      [
+        "one hundred",
+        "ميّة@مِيّة",
+        "miyye"
+      ],
+      [
+        "fifty",
+        "خمسين@خَمْسين",
+        "khamsin"
+      ],
+      [
+        "two hundred",
+        "ميتين@ميتَيْن",
+        "mitein"
+      ],
+      [
+        "three hundred",
+        "ثلاثميّة@ثْلاثْمِيّة",
+        "tlat-miyye"
+      ]
+    ],
+    "index": 13
+  },
+  "supermarket_2": {
+    "name": "At the cash-desk",
+    "explanations": `### Short notes about this topic
+
+**Total and price.** 
+'''المَجْموع''' **il-majmu'** = the total.
+'''حَقّه''' **ha''o** = its price. 
+You pay with: '''دَفَع بِالبِطاقة''' **dafa' bil-bitaqa** — paid by card, '''دَفَع كاش''' **dafa' cash** — paid cash.
+
+**Card does not go through.**
+'''بِطاقْتي ما عَم بِتْمْرُق''' **bita'ti ma 'am bitmru'** — my card is not going through.
+The answer in the shop is: '''جَرِّب تِمْرُق البِطاقة كَمان مَرّة''' **jarrib timru' il-bitaqa kaman marra** — try to swipe the card one more time.
+
+**Split the amount.**
+
+'''فيني أُقْسُم المَبْلَغ عَلى دَفْعَتَيْن؟''' **fini aqsum il-mablagh 'a daf'atein?** — can I split the amount into two payments?
+Model answer: '''أَرْبَعين لِيرة كاش وَسَبْعة وَأَرْبَعين بِالبِطاقة''' **arba'in lira cash w saba' w arba'in bil-bitaqa** — 40 lira cash and 47 by card.
+
+**Discount did not apply.**
+'''الخَصِم ما نِزِل''' **il-khusum ma nizil** — the discount did not come down / did not apply.
+'''الخَصِم''' **il-khusum** you already know, here only the verb part is new: '''ما نِزِل''' **ma nizil**.
+
+**Bag and receipt.**
+'''بَلا كيس''' **bala kis** — without a bag,
+'''بَدَّك الفاتورة؟''' **baddak il-fatura?** — do you want the receipt?
+'''صُنْدوق''' **sandu'** is the cash register itself, the place where you pay.
+`,
+    "story": `##story-line## ''' رامي راح عالصّندوق مع الجّبنة والحليب@رامي راح عَالصُّنْدوق مَع الجِّبْنة وَالحَليب ''' ##story-translation## Rami went to the cash register with the cheese and the milk. ##story-transcr## rami rah 'as-sandu' ma' il-jibne wil-halib
+##story-line## ''' المجموع طلع سبعة وتمانين ليرة@المَجْموع طِلِع سَبْعة وَتْمانين لِيرة ''' ##story-translation## The total came to 87 lira. ##story-transcr## il-majmu' tili' saba' w tmanin lira
+##story-line## ''' قال الخصم ما نزل@قال الخَصِم ما نِزِل ''' ##story-translation## He said the discount did not apply. ##story-transcr## al il-khusum ma nizil
+##story-line## ''' بطاقتو ما عم بتمرق، جرّب كمان مرّة@بِطاقْتو ما عَم بِتْمْرُق، جَرِّب كَمان مَرّة ''' ##story-translation## His card is not going through, try one more time. ##story-transcr## bita'to ma 'am bitmru', jarrib kaman marra
+##story-line## ''' قال فيني أقسم المبلغ على دفعتين؟@قال فيني أُقْسُم المَبْلَغ عَلى دَفْعَتَيْن؟ ''' ##story-translation## He said can I split the amount into two payments? ##story-transcr## al fini aqsum il-mablagh 'a daf'atein?
+##story-line## ''' دفع أربعين ليرة كاش وسبعة وأربعين بالبطاقة@دَفَع أَرْبَعين لِيرة كاش وَسَبْعة وَأَرْبَعين بِالبِطاقة ''' ##story-translation## He paid 40 lira cash and 47 by card. ##story-transcr## dafa' arba'in lira cash w saba' w arba'in bil-bitaqa
+##story-line## ''' أخذ الكيس والفاتورة وروّح عالبيت مبسوط@أَخَذ الكيس وَالفاتورة وَرَوَّح عَالبَيْت مَبْسوط ''' ##story-translation## He took the bag and the receipt and went home happy. ##story-transcr## akhad il-kis wil-fatura w rawwah 'al-beit mabsut`,
+    "sentences": [
+      [
+        "Wholemeal bread is in section 14",
+        "الخبز من طحين قمح كامل بالقسم أربعطعشر@الخُبِز مِن طْحين قَمْح كامِل بِالقِسِم أَرْبَعْطَعْشَر",
+        "il-khubiz min thin qamh kamil bil-qisim arba'tashar"
+      ],
+      [
+        "Where is the bread section please?",
+        "وين قسم الخبز لو سمحت؟@وين قِسِم الخُبِز لَوْ سَمَحْت؟",
+        "wen qisim il-khubiz law samaht?"
+      ],
+      [
+        "The dairy section is this first section",
+        "قسم الألبان هاد القسم الأوّل@قِسِم الأَلْبان هاد القِسِم الأَوَّل",
+        "qisim il-alban had il-qisim il-awwal"
+      ],
+      [
+        "Where is the vegetables and fruits section please?",
+        "وين قسم الخضرة والفواكه لو سمحت؟@وين قِسِم الخُضْرة وَالفَواكِه لَوْ سَمَحْت؟",
+        "wen qisim il-khudra wil-fawakeh law samaht?"
+      ],
+      [
+        "Bread is in section 14, cheese is in section 5",
+        "الخبز بالقسم أربعطعشر، الجّبنة بالقسم خمسة@الخُبِز بِالقِسِم أَرْبَعْطَعْشَر، الجِّبْنة بِالقِسِم خَمْسة",
+        "il-khubiz bil-qisim arba'tashar, il-jibne bil-qisim khamse"
+      ],
+      [
+        "The big loaf 750 grams costs 13 lira",
+        "الرّغيف الكبير سبعميّة وخمسين غرام حقّه تلطّعشر ليرة@الرَّغيف الكْبير سَبْعْمِيّة وَخَمْسين غْرام حَقّه تْلَطَّعْشَر لِيرة",
+        "ir-rghif il-kbir saba'-miyye w khamsin ghram ha''o tlatashar lira"
+      ],
+      [
+        "The small loaf 400 grams costs 9 lira",
+        "الرّغيف الصغير أربعميّة غرام حقّه تسع ليرة@الرَّغيف الصْغير أَرْبَعْمِيّة غْرام حَقّه تِسَع لِيرة",
+        "ir-rghif is-sghir arba'-miyye ghram ha''o tisa' lira"
+      ],
+      [
+        "A kilo of apples costs 12 lira",
+        "كيلو تفّاح حقّه إثنعشر ليرة@كيلو تُفّاح حَقّه إثْنَعْشَر لِيرة",
+        "kilo tiffah ha''o itna'shar lira"
+      ],
+      [
+        "Apples and bread together are 21 lira",
+        "التّفّاح والخبز مع بعض واحد وعشرين ليرة@التُّفّاح وَالخُبِز مَع بَعَض واحَد وَعِشْرين لِيرة",
+        "it-tiffah wil-khubiz ma' ba'ad wahed w 'ishrin lira"
+      ],
+      [
+        "Is there an offer on apples today?",
+        "في عرض على التّفّاح اليوم؟@في عَرْض عَلى التُّفّاح اليَوْم؟",
+        "fi 'ard 'at-tiffah il-yom?"
+      ],
+      [
+        "The total is 87 lira",
+        "المجموع سبعة وتمانين ليرة@المَجْموع سَبْعة وَتْمانين لِيرة",
+        "il-majmu' saba' w tmanin lira"
+      ],
+      [
+        "The total is 65 lira, I paid cash",
+        "المجموع خمسة وستّين ليرة، دفعت كاش@المَجْموع خَمْسة وَسِتّين لِيرة، دَفَعْت كاش",
+        "il-majmu' khamse w sittin lira, dafa't cash"
+      ],
+      [
+        "My card is not going through",
+        "بطاقتي ما عم بتمرق@بِطاقْتي ما عَم بِتْمْرُق",
+        "bita'ti ma 'am bitmru'"
+      ],
+      [
+        "Try to swipe the card again",
+        "جرّب تمرق البطاقة كمان مرّة@جَرِّب تِمْرُق البِطاقة كَمان مَرّة",
+        "jarrib timru' il-bitaqa kaman marra"
+      ],
+      [
+        "Can I split the amount into two payments?",
+        "فيني أقسم المبلغ على دفعتين؟@فيني أُقْسُم المَبْلَغ عَلى دَفْعَتَيْن؟",
+        "fini aqsum il-mablagh 'a daf'atein?"
+      ],
+      [
+        "40 lira cash and 47 by card",
+        "أربعين ليرة كاش وسبعة وأربعين بالبطاقة@أَرْبَعين لِيرة كاش وَسَبْعة وَأَرْبَعين بِالبِطاقة",
+        "arba'in lira cash w saba' w arba'in bil-bitaqa"
+      ],
+      [
+        "The 12 lira discount didn't apply",
+        "الخصم إثنعشر ليرة ما نزل@الخَصِم إثْنَعْشَر لِيرة ما نِزِل",
+        "il-khusum itna'shar lira ma nizil"
+      ],
+      [
+        "I want a big bag please",
+        "بدّي كيس كبير لو سمحت@بَدّي كيس كْبير لَوْ سَمَحْت",
+        "baddi kis kbir law samaht"
+      ],
+      [
+        "Without a bag, thanks, I have a bag",
+        "بلا كيس، شكرا، معي كيس@بَلا كيس، شُكْراً، مَعي كيس",
+        "bala kis, shukran, ma'i kis"
+      ],
+      [
+        "Do you want the receipt? Yes, please",
+        "بدّك الفاتورة؟ أيوة لو سمحت@بَدَّك الفاتورة؟ أيْوة لَوْ سَمَحْت",
+        "baddak il-fatura? aywa, law samaht"
+      ],
+      [
+        "I paid by card, where is the receipt please?",
+        "دفعت بالبطاقة، وين الفاتورة لو سمحت؟@دَفَعْت بِالبِطاقة، وين الفاتورة لَوْ سَمَحْت؟",
+        "dafa't bil-bitaqa, wen il-fatura law samaht?"
+      ]
+    ],
+    "words": [
+      [
         "flour",
         "طحين@طْحين",
-        "T-hin"
+        "thin"
       ],
       [
         "wheat",
         "قمح@قَمْح",
         "qamh"
-      ],
-      [
-        "whole",
-        "كامل@كامِل",
-        "kamil"
       ],
       [
         "section",
@@ -4427,6 +4647,16 @@ The '''بِـ''' __bi-__ is important: it means by this amount.
         "its price",
         "حقّه@حَقّه",
         "ha''o"
+      ],
+      [
+        "together",
+        "مع بعض@مَع بَعَض",
+        "ma' ba'ad"
+      ],
+      [
+        "offer",
+        "عرض@عَرْض",
+        "'ard"
       ],
       [
         "total",
@@ -4447,6 +4677,11 @@ The '''بِـ''' __bi-__ is important: it means by this amount.
         "try",
         "جرّب@جَرِّب",
         "jarrib"
+      ],
+      [
+        "one more time",
+        "كمان مرّة@كَمان مَرّة",
+        "kaman marra"
       ],
       [
         "to split",
@@ -4479,19 +4714,19 @@ The '''بِـ''' __bi-__ is important: it means by this amount.
         "dafa'"
       ],
       [
-        "ten",
-        "عشر@عَشَر",
-        "'ashar"
+        "bag",
+        "كيس",
+        "kis"
       ],
       [
-        "twelve",
-        "إثنعشر@إثْنَعْشَر",
-        "itna'shar"
+        "receipt",
+        "فاتورة",
+        "fatura"
       ],
       [
-        "eighteen",
-        "تمنطعشر@تْمَنْطَعْشَر",
-        "tmantashar"
+        "cash register",
+        "صندوق@صُنْدوق",
+        "sandu'"
       ],
       [
         "fourteen",
@@ -4499,29 +4734,39 @@ The '''بِـ''' __bi-__ is important: it means by this amount.
         "arba'tashar"
       ],
       [
-        "twenty-five",
-        "خمسة وعشرين@خَمْسة وَعِشْرين",
-        "khamse w 'ishrin"
+        "seven hundred fifty",
+        "سبعميّة وخمسين@سَبْعْمِيّة وَخَمْسين",
+        "saba'-miyye w khamsin"
       ],
       [
-        "sixty-five",
-        "خمسة وستّين@خَمْسة وَسِتّين",
-        "khamse w sittin"
-      ],
-      [
-        "two hundred",
-        "ميتين@ميتَيْن",
-        "mitein"
-      ],
-      [
-        "three hundred",
-        "ثلاثميّة@ثْلاثْمِيّة",
-        "tlat-miyye"
+        "thirteen",
+        "تلطّعشر@تْلَطَّعْشَر",
+        "tlatashar"
       ],
       [
         "four hundred",
         "أربعميّة@أَرْبَعْمِيّة",
         "arba'-miyye"
+      ],
+      [
+        "nine",
+        "تسع@تِسَع",
+        "tisa'"
+      ],
+      [
+        "twenty-one",
+        "واحد وعشرين@واحَد وَعِشْرين",
+        "wahed w 'ishrin"
+      ],
+      [
+        "eighty-seven",
+        "سبعة وتمانين@سَبْعة وَتْمانين",
+        "saba' w tmanin"
+      ],
+      [
+        "sixty-five",
+        "خمسة وستّين@خَمْسة وَسِتّين",
+        "khamse w sittin"
       ],
       [
         "forty",
@@ -4532,14 +4777,9 @@ The '''بِـ''' __bi-__ is important: it means by this amount.
         "forty-seven",
         "سبعة وأربعين@سَبْعة وَأَرْبَعين",
         "saba' w arba'in"
-      ],
-      [
-        "eighty-seven",
-        "سبعة وتمانين@سَبْعة وَتْمانين",
-        "saba' w tmanin"
       ]
     ],
-    "index": 13
+    "index": 14
   },
   "on_road_1": {
     "name": "Cars and traffic",
@@ -4821,7 +5061,7 @@ The '''بِـ''' __bi-__ is important: it means by this amount.
         "iqaf"
       ]
     ],
-    "index": 14
+    "index": 15
   },
   "describe_family_1": {
     "name": "Tell about your family",
@@ -5040,7 +5280,7 @@ Family vocab in Levantine is built on three shortcuts.
 ##story-line## ''' أخوي الكبير تجوّز من سنتين، مرته أصلها من طرابلس@أَخوي الكْبير تْجَوَّز مِن سَنْتَيْن، مَرْته أَصِلها مِن طْرابْلُس ''' ##story-translation## My eldest brother got married two years ago, his wife is originally from Tripoli ##story-transcr## akhuy il-kbir tjawwaz min santein, marto asilha min Trablous
 ##story-line## ''' هلّأ عندهن صبي، عمره سنتين@هَلّأ عِنْدهُن صَبي، عُمْره سَنْتَيْن ''' ##story-translation## Now they have a baby boy, he is two years old ##story-transcr## halla 'indhun sabi, 'umro santein
 ##story-line## ''' كلّنا منجتمع عند أبوي وإمّي كلّ سبت@كِلّنا مِنْجْتَمَع عِنْد أَبوي وَإِمّي كِلّ سَبِت ''' ##story-translation## We all gather at my parents' place every Saturday ##story-transcr## killna minijtama' 'ind abuy w immi kill sabit`,
-    "index": 15
+    "index": 16
   },
   "training_1": {
     "name": "Practice the Learned",
@@ -6803,6 +7043,6 @@ The goal is to practice independently in the game format, but without the risk o
       ]
     ],
     "sentences": [],
-    "index": 16
+    "index": 17
   }
 };
