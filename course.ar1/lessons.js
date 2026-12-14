@@ -4217,17 +4217,30 @@ Salamtak ('''سَلَامْتَك''') / Salamtik ('''سَلَامْتِك'''): T
     "name": "In the supermarket",
     "explanations": `### Short notes about this topic
 
-**Numbers are words, not digits.** In this lesson all numbers are written out in Arabic — '''عَشَر''', '''إثْنَعْشَر''', '''ميتَيْن''' — so you learn to pronounce and understand them, not just to read 10, 12, 200. In Levantine, teens are fused: '''إثْنَعْشَر''' __itna'shar__ (12), '''أَرْبَعْطَعْشَر''' __arba'tashar__ (14), '''تْمَنْطَعْشَر''' __tmantashar__ (18). Tens are built as unit + w + ten: '''خَمْسة وَعِشْرين''' __khamse w 'ishrin__ (25), '''سَبْعة وَتْمانين''' __saba' w tmanin__ (87). Hundreds: '''مِيّة''' __miyye__ (100), '''ميتَيْن''' __mitein__ (200), '''ثْلاثْمِيّة''' __tlat-miyye__ (300), '''أَرْبَعْمِيّة''' __arba'-miyye__ (400).
-**Cheaper / more expensive.** '''أَرْخَص''' __arkhas__ and '''أَغْلى''' __aghla__ are comparatives. The pattern is:
+**Numbers are words, not digits.**
+In this lesson all numbers are written out in Arabic — '''عَشَر''', '''إثْنَعْشَر''', '''ميتَيْن''' — so you learn to pronounce and understand them, not just to read 10, 12, 200.
+In Levantine, teens are fused: '''إثْنَعْشَر''' __itna'shar__ (12), '''أَرْبَعْطَعْشَر''' __arba'tashar__ (14), '''تْمَنْطَعْشَر''' __tmantashar__ (18).
+Tens are built as unit + w + ten: '''خَمْسة وَعِشْرين''' __khamse w 'ishrin__ (25), '''سَبْعة وَتْمانين''' __saba' w tmanin__ (87).
+Hundreds: '''مِيّة''' __miyye__ (100), '''ميتَيْن''' __mitein__ (200), '''ثْلاثْمِيّة''' __tlat-miyye__ (300), '''أَرْبَعْمِيّة''' __arba'-miyye__ (400).
+
+**Cheaper / more expensive.**
+'''أَرْخَص''' __arkhas__ and '''أَغْلى''' __aghla__ are comparatives.
+The pattern is:
 '''هاد الجِّبْنة أَرْخَص بِـعَشَر لِيرة''' __had il-jibne arkhas bi-'ashar lira__ — This cheese is cheaper by 10 lira.
 The '''بِـ''' __bi-__ is important: it means by this amount.
-**Weigh me.** '''إِوْزِنّي''' __wzinni__ = weigh + for me. Levantine imperative + -ni (for me) is very common in a shop: '''عْطيني''' __'tini__ (give me), '''إِوْزِنّي''' __wzinni__ (weigh for me).
-**Slice or leave it?** '''أَقَطِّعْها رْفيع وَلّا أُتْرُكْها شَقْفة؟''' __aqatti'ha rfi' walla atrukha sha'fe?__ — Do I slice it thin or leave it as a piece? '''شَقْفة''' __sha'fe__ is the everyday word for a chunk / piece of cheese, meat, bread.
-**Expiry.** Two ways to say it:
+
+**Weigh me.**
+'''إِوْزِنّي''' __wzinni__ = weigh + for me. Levantine imperative + -ni (for me) is very common in a shop: '''عْطيني''' __'tini__ (give me), '''إِوْزِنّي''' __wzinni__ (weigh for me).
+
+**Slice or leave it?**
+'''أَقَطِّعْها رْفيع وَلّا أُتْرُكْها شَقْفة؟''' __aqatti'ha rfi' walla atrukha sha'fe?__ — Do I slice it thin or leave it as a piece?
+'''شَقْفة''' __sha'fe__ is the everyday word for a chunk / piece of cheese, meat, bread.
+
+**Expiry.**
+Two ways to say it:
 - '''تاريخ الانْتِهاء''' __tarikh il-intiha__ — expiry date, formal, on the label
 - '''بْيِخْلَص بُكْرا''' __byikhlas bukra__ — it finishes / expires tomorrow, spoken
 '''بْيِضَلّ إثْنَعْشَر يَوْم''' __bidall itna'shar yom__ = it stays good for 12 more days.
-**Paying.** '''المَجْموع''' __il-majmu'__ = the total. '''حَقّه''' __ha''o__ = its price. '''بِالبِطاقة''' __bil-bitaqa__ = by card, '''كاش''' __cash__ = cash. If the card fails: '''بِطاقْتي ما عَم بِتْمْرُق''' __bita'ti ma 'am bitmru'__ — my card is not going through. If the discount didn't apply: '''الخَصِم ما نِزِل''' __il-khusum ma nizil__ — the discount didn't come down / didn't apply.
 `,
     "story": `##story-line## ''' رامي راح عالسّوبرماركت الصّبح بكّير@رامي راح عَالسّوبِرْمارْكِت الصُّبْح بَكّير ''' ##story-translation## Rami went to the supermarket early in the morning. ##story-transcr## rami rah 'as-supermarket is-subih bakkir
 ##story-line## ''' سأل عن حليب ثلاثة بالميّة دسم بدون لاكتوز@سَأَل عَن حَليب ثْلاثة بِالمِيّة دَسَم بِدون لاكْتوز ''' ##story-translation## He asked about milk with 3% fat without lactose. ##story-transcr## sa'al 'an halib tlate bil-miyye dasam bidun laktuz
