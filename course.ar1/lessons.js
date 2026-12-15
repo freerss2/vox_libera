@@ -4633,6 +4633,31 @@ Model answer: '''أَرْبَعين لِيرة كاش وَسَبْعة وَأَ�
         "I paid by card, where is the receipt please?",
         "دفعت بالبطاقة، وين الفاتورة لو سمحت؟@دَفَعْت بِالبِطاقة، وين الفاتورة لَوْ سَمَحْت؟",
         "dafa't bil-bitaqa, wen il-fatura law samaht?"
+      ],
+      [
+        "I have banknotes, I don't have small change",
+        "معي مصاري ورق، ما معي فراطة@مَعي مَصاري وَرَق، ما مَعي فْراطة",
+        "ma'i masari wara', ma ma'i fraata"
+      ],
+      [
+        "Do you want a basket or a cart please?",
+        "بدّك سلّة ولّا عرباية لو سمحت؟@بَدَّك سَلّة وَلّا عَرَبايِة لَوْ سَمَحْت؟",
+        "baddak salle walla 'arabaye law samaht?"
+      ],
+      [
+        "Take a basket, you don't need a cart",
+        "خذ سلّة، ما بدّك عرباية@خُذ سَلّة، ما بَدَّك عَرَبايِة",
+        "khud salle, ma baddak 'arabaye"
+      ],
+      [
+        "The change is 5 lira in small change",
+        "الباقي خمسة ليرة فراطة@الباقي خَمْسة لِيرة فْراطة",
+        "il-baqi khamse lira fraata"
+      ],
+      [
+        "The cashier gave me all the change in small change",
+        "الكاشير عطاني الباقي كلّو فراطة@الكاشير عَطاني الباقي كُلّو فْراطة",
+        "il-kashir 'atani il-baqi kullo fraata"
       ]
     ],
     "words": [
@@ -4702,6 +4727,11 @@ Model answer: '''أَرْبَعين لِيرة كاش وَسَبْعة وَأَ�
         "aqsum"
       ],
       [
+        "said",
+        "قال",
+        "'al"
+      ],
+      [
         "amount",
         "مبلغ@مَبْلَغ",
         "mablagh"
@@ -4740,6 +4770,36 @@ Model answer: '''أَرْبَعين لِيرة كاش وَسَبْعة وَأَ�
         "cash register",
         "صندوق@صُنْدوق",
         "sandu'"
+      ],
+      [
+        "banknotes",
+        "مصاري ورق@مَصاري وَرَق",
+        "masari wara'"
+      ],
+      [
+        "small change",
+        "فراطة@فْراطة",
+        "fraata"
+      ],
+      [
+        "basket",
+        "سلّة@سَلّة",
+        "salle"
+      ],
+      [
+        "cart",
+        "عرباية@عَرَبايِة",
+        "'arabaye"
+      ],
+      [
+        "change",
+        "الباقي",
+        "il-baqi"
+      ],
+      [
+        "cashier",
+        "كاشير",
+        "kashir"
       ],
       [
         "fourteen",

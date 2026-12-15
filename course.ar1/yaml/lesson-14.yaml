@@ -202,6 +202,26 @@ sentences:
   transliteration: "dafa't bil-bitaqa, wen il-fatura law samaht?"
   ru: "Я заплатил картой, где чек, пожалуйста?"
 
+- ar: "مَعي مَصاري وَرَق، ما مَعي فْراطة"
+  en: "I have banknotes, I don't have small change"
+  transliteration: "ma'i masari wara', ma ma'i fraata"
+  ru: "У меня купюры, мелочи нет"
+- ar: "بَدَّك سَلّة وَلّا عَرَبايِة لَوْ سَمَحْت؟"
+  en: "Do you want a basket or a cart please?"
+  transliteration: "baddak salle walla 'arabaye law samaht?"
+  ru: "Вам корзину или тележку, пожалуйста?"
+- ar: "خُذ سَلّة، ما بَدَّك عَرَبايِة"
+  en: "Take a basket, you don't need a cart"
+  transliteration: "khud salle, ma baddak 'arabaye"
+  ru: "Возьми корзину, тележка тебе не нужна"
+- ar: "الباقي خَمْسة لِيرة فْراطة"
+  en: "The change is 5 lira in small change"
+  transliteration: "il-baqi khamse lira fraata"
+  ru: "Сдача 5 лир мелочью"
+- ar: "الكاشير عَطاني الباقي كُلّو فْراطة"
+  en: "The cashier gave me all the change in small change"
+  transliteration: "il-kashir 'atani il-baqi kullo fraata"
+  ru: "Кассир дал мне всю сдачу мелочью"
 
 words:
 
@@ -257,6 +277,10 @@ words:
   ar: أُقْسُم
   transliteration: "aqsum"
   ru: разбить / разделить
+- en: said
+  ar: قال
+  transliteration: "'al"
+  ru: сказал
 - en: amount
   ar: مَبْلَغ
   transliteration: "mablagh"
@@ -289,6 +313,30 @@ words:
   ar: صُنْدوق
   transliteration: "sandu'"
   ru: касса
+- en: banknotes
+  ar: مَصاري وَرَق
+  transliteration: "masari wara'"
+  ru: купюры
+- en: small change
+  ar: فْراطة
+  transliteration: "fraata"
+  ru: мелочь
+- en: basket
+  ar: سَلّة
+  transliteration: "salle"
+  ru: корзина
+- en: cart
+  ar: عَرَبايِة
+  transliteration: "'arabaye"
+  ru: тележка
+- en: change
+  ar: الباقي
+  transliteration: "il-baqi"
+  ru: сдача
+- en: cashier
+  ar: كاشير
+  transliteration: "kashir"
+  ru: кассир
 - en: fourteen
   ar: أَرْبَعْطَعْشَر
   transliteration: "arba'tashar"
