@@ -3098,7 +3098,7 @@ document.addEventListener('keydown', (event) => {
 // dictionary mapping target and UI tags to be used in generated HTML
 function buildMarkdownConf(targetLanguage, targetDirection, userLanguage, userDirection) {
   return {
-    'targetTags': `class="target-text" dir="${targetDirection}" lang="${targetLanguage}"`,
+    'targetTags': `class="target-text mixed-target-text" dir="${targetDirection}" lang="${targetLanguage}"`,
     'userTags': `class="user-text" dir="${userDirection}" lang="${userLanguage}"`
   };
 }
