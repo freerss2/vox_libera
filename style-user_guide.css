@@ -53,3 +53,85 @@
 html {
     scroll-behavior: smooth;
 }
+
+/* Presentation toolbar: chapter dots stay centered while utility controls
+   share the right side. */
+.step-nav.top-nav {
+    position: sticky;
+    display: grid;
+    grid-template-columns: 48px minmax(0, 1fr) 96px;
+    align-items: center;
+    justify-content: initial;
+}
+
+.presentation-dots {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 0;
+}
+
+.presentation-right-controls {
+    display: flex;
+    align-items: center;
+    justify-self: end;
+    gap: 6px;
+}
+
+.language-control {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.presentation-back {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 36px;
+    height: 36px;
+    color: var(--text-color);
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.presentation-back:hover,
+.presentation-back:focus-visible {
+    background: rgb(var(--color-info-rgb), 0.12);
+}
+
+.toolbar-icon {
+    width: 20px;
+    height: 20px;
+    display: block;
+    fill: none;
+    stroke: currentcolor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    flex: 0 0 auto;
+}
+
+.globe-icon {
+    color: var(--text-color);
+}
+
+.step-nav.top-nav .settings-select.in-toolbar {
+    position: static;
+    left: auto;
+    width: 54px;
+    max-width: 54px;
+    box-sizing: border-box;
+}
+
+@media (width <= 600px) {
+    .step-nav.top-nav {
+        grid-template-columns: 40px minmax(0, 1fr) 86px;
+        min-height: 36px;
+    }
+
+    .presentation-dots .nav-item {
+        padding-inline: 5px;
+        font-size: 20px;
+    }
+}

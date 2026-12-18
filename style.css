@@ -80,6 +80,47 @@ body {
     text-align: center;
 }
 
+.main-language-control {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transform: translateY(-50%);
+}
+
+.main-toolbar-icon {
+    width: 24px;
+    height: 24px;
+    display: block;
+    fill: none;
+    stroke: currentcolor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    flex: 0 0 auto;
+}
+
+.top-nav-main .settings-select.in-toolbar {
+    position: static;
+    left: auto;
+    width: 54px;
+    max-width: 54px;
+    box-sizing: border-box;
+}
+
+@media (width <= 600px) {
+    .main-language-control {
+        right: 8px;
+        gap: 5px;
+    }
+
+    .top-nav-main {
+        padding-inline: 8px;
+    }
+}
+
 .top-nav {
     justify-content: center;
     text-align: center;

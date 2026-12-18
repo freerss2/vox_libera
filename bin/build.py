@@ -13,6 +13,8 @@ import xml.etree.ElementTree as ET
 VERSION_FILE = "version.txt"
 CHECKSUMS_FILE = "checksums.txt"
 TEMPLATE_PATH = os.path.join("src", "course.template.html")
+INDEX_TEMPLATE_PATH = os.path.join("src", "index.template.html")
+USER_GUIDE_TEMPLATE_PATH = os.path.join("src", "user_guide.template.html")
 LUCIDE_SVG_DIR = os.path.join("src", "svg", "lucide")
 NARRATOR_SVG_DIR = os.path.join("src", "svg", "narrators")
 NARRATOR_MANIFEST_PATH = os.path.join(NARRATOR_SVG_DIR, "manifest.json")
@@ -417,6 +419,56 @@ def get_embedded_html(file_name):
     return content
 
 
+def build_user_guide(template_path, placeholder, embedded_html, app_version):
+    """Build the user guide with the shared icon sprite and script versions."""
+    if not os.path.exists(template_path):
+        return
+
+    with open(template_path, 'r', encoding='utf-8') as f:
+        template = f.read()
+
+    scripts = embedded_html + "\n"
+    for script_path in (
+        "js/common.js",
+        "js/settings.js",
+        "js/i18n.js",
+        "js/locales.js",
+        "js/user_guide.js",
+    ):
+        scripts += f'    <script src="{script_path}?ver={app_version}" defer></script>\n'
+
+    final_html = template.replace(placeholder, scripts.strip())
+    final_html = final_html.replace("{{VERSION}}", app_version)
+    with open('user_guide.html', 'w', encoding='utf-8') as f:
+        f.write(final_html)
+    print("✅  Successfully built user guide: user_guide.html")
+
+
+def build_index(template_path, placeholder, embedded_html, app_version):
+    """Build the main screen with the shared icon sprite and script versions."""
+    if not os.path.exists(template_path):
+        return
+
+    with open(template_path, 'r', encoding='utf-8') as f:
+        template = f.read()
+
+    scripts = embedded_html + "\n"
+    for script_path in (
+        "js/common.js",
+        "js/settings.js",
+        "js/i18n.js",
+        "js/locales.js",
+        "js/main.js",
+    ):
+        scripts += f'    <script src="{script_path}?ver={app_version}" defer></script>\n'
+
+    final_html = template.replace(placeholder, scripts.strip())
+    final_html = final_html.replace("{{VERSION}}", app_version)
+    with open('index.html', 'w', encoding='utf-8') as f:
+        f.write(final_html)
+    print("✅  Successfully built main screen: index.html")
+
+
 def build(args):
     """
     Main build function to generate course HTML files
@@ -457,6 +509,10 @@ def build(args):
     if not embedded_html:
         print(f"❌  Error: Failed to generate embedded HTML from {LUCIDE_SVG_DIR}!")
         return 1
+
+    # Generate the user guide from its template using the same embedded icon sprite
+    build_user_guide(USER_GUIDE_TEMPLATE_PATH, PLACEHOLDER, embedded_html, app_version)
+    build_index(INDEX_TEMPLATE_PATH, PLACEHOLDER, embedded_html, app_version)
 
     # Generate HTML per course
     for course_id, web_scripts in courses.items():

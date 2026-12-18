@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <link rel="icon" />
+    <title>Vox-Libera - Learn Any Language v2.8</title>
+    <script>
+      const html_code_ver = '2.8.4';
+    </script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="common_style.css">
+
+</head>
+<body>
+    <nav class="top-nav-main">
+      <span data-i18n="main|app-name"> </span>
+      <div class="main-language-control" title="Language">
+        <svg class="main-toolbar-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#lucide-globe"></use></svg>
+        <select id="ui-lang-select" class="settings-select in-toolbar" aria-label="Language">
+        </select>
+      </div>
+    </nav>
+    <main id="app-container">
+
+      <div id="about-screen">
+        <div class="course-selector" id="course-selector">
+
+          <button data-i18n="main|user-guide" class="course-btn" onclick="location.href='user_guide.html'">User Guide</button>
+
+          <button data-i18n="main|documentation" class="course-btn" onclick="location.href='https://github.com/freerss2/vox_libera/blob/main/README.md'">Technical Documentation</button>
+
+        <!-- buttons with links to supported courses -->
+        </div>
+      </div>
+
+      <img id="qr-code" src="img/vox_libera_qr.png">
+
+    </main>
+
+    <div id="narrator-container">
+      <div id="speech-bubble" class="hidden">
+        <div id="bubble-text"></div>
+        <div class="bubble-tail"></div>
+      </div>
+
+      <div id="narrator-wrapper">
+      </div>
+    </div>
+
+    __VOX_LIBERA_SCRIPTS_PLACEHOLDER__
+
+</body>
+</html>

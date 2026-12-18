@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <link rel="icon" />
+    <title>Vox-Libera - User Guide</title>
+    <link rel="stylesheet" href="style-user_guide.css">
+    <link rel="stylesheet" href="common_style.css">
+</head>
+
+<body>
+    <nav class="step-nav top-nav">
+      <a href="index.html" class="presentation-back" title="Back" aria-label="Back">
+        <svg class="toolbar-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#lucide-back"></use></svg>
+      </a>
+      <div class="presentation-dots" aria-label="Guide sections">
+        <!-- a href="#" class="nav-item">💬</a -->
+        <a href="#intro" class="nav-item active" aria-label="Introduction">●</a>
+        <a href="#interface" class="nav-item" aria-label="Interface">●</a>
+        <a href="#usage" class="nav-item" aria-label="Usage">●</a>
+        <a href="#summary" class="nav-item" aria-label="Summary">●</a>
+      </div>
+      <div class="presentation-right-controls">
+        <label class="language-control" title="Language">
+          <svg class="toolbar-icon globe-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#lucide-globe"></use></svg>
+          <select id="ui-lang-select" class="settings-select in-toolbar" aria-label="Language">
+          </select>
+        </label>
+      </div>
+    </nav>
+
+    <main id="app-container">
+    </main>
+
+    <div id="narrator-container">
+      <div id="speech-bubble" class="hidden">
+        <div id="bubble-text">
+            </div>
+        <div class="bubble-tail"></div>
+      </div>
+
+      <div id="narrator-wrapper">
+      </div>
+    </div>
+
+    __VOX_LIBERA_SCRIPTS_PLACEHOLDER__
+
+</body>
+</HTML>
