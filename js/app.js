@@ -1061,7 +1061,9 @@ function initGameEngine(screen_id) {
 function decodeLearnItem(item) {
   const user_lang = i18n_ct(item[0]);
   const translit = item[2] || '';
-  return [user_lang, item[1], translit];
+  const decoded = [user_lang, item[1], translit];
+  if (Object.hasOwn(item, '_origin')) decoded._origin = item._origin;
+  return decoded;
 }
 
 // --------------------------------- flash-cards
@@ -2556,14 +2558,26 @@ function getRawTopicData(topicId, inputTypes) {
 }
 
 function dedupeByTargetVisual(items) {
-  const seen = new Set();
-  return items.filter(item => {
-    if (!item || typeof item[1] !== 'string') return false;
+  const seen = new Map();
+  items.forEach(item => {
+    if (!item || typeof item[1] !== 'string') return;
     const key = itemDisplayText(item);
-    if (seen.has(key)) return false;
-    seen.add(key);
-    return true;
+    const previous = seen.get(key);
+    if (!previous) {
+      seen.set(key, item);
+      return;
+    }
+    const origin = item._origin;
+    const previousOrigin = previous._origin;
+    const itemRank = origin ? origin.topicIndex : Number.MAX_SAFE_INTEGER;
+    const previousRank = previousOrigin ? previousOrigin.topicIndex : Number.MAX_SAFE_INTEGER;
+    if (itemRank < previousRank ||
+        (itemRank === previousRank && origin && previousOrigin &&
+         origin.isCurrentTopic && !previousOrigin.isCurrentTopic)) {
+      seen.set(key, item);
+    }
   });
+  return [...seen.values()];
 }
 
 function removeTargetVisualConflicts(items) {
@@ -2586,6 +2600,51 @@ function removeSortVisualConflicts(pairs) {
   return pairs.filter(pair =>
     pair.every(word => visualCounts.get(wordDisplayText(word)) === 1)
   );
+}
+
+function getOrderedTopicIds() {
+  const topicIds = Object.keys(topics).filter(topicId => topicId != GENERAL_TOPIC_ID);
+  const fallbackIndex = new Map(topicIds.map((topicId, index) => [topicId, index]));
+  return topicIds.sort((a, b) => {
+    const indexA = Number.isFinite(topics[a].index) ? topics[a].index : fallbackIndex.get(a);
+    const indexB = Number.isFinite(topics[b].index) ? topics[b].index : fallbackIndex.get(b);
+    return indexA - indexB;
+  });
+}
+
+function tagTopicItems(topicId, inputTypes, isCurrentTopic) {
+  const topicIndex = getOrderedTopicIds().indexOf(topicId);
+  return getRawTopicData(topicId, inputTypes).map(item => {
+    const taggedItem = item.slice();
+    taggedItem._origin = { topicId, isCurrentTopic, topicIndex };
+    return taggedItem;
+  });
+}
+
+function getCompletedTopicStrata() {
+  const completedTopicIds = getOrderedTopicIds().filter(topicId => getTopicState(topicId));
+  const strataByTopic = new Map();
+  const topicCount = completedTopicIds.length;
+  if (topicCount === 0) return strataByTopic;
+
+  if (topicCount <= 3) {
+    completedTopicIds.forEach(topicId => strataByTopic.set(topicId, null));
+    return strataByTopic;
+  }
+
+  const base = Math.floor(topicCount / 3);
+  const remainder = topicCount % 3;
+  const stratumSizes = [base, base, base];
+  for (let i = 0; i < remainder; i++) stratumSizes[i]++;
+
+  let topicOffset = 0;
+  stratumSizes.forEach((size, stratum) => {
+    for (let i = 0; i < size; i++) {
+      strataByTopic.set(completedTopicIds[topicOffset + i], stratum);
+    }
+    topicOffset += size;
+  });
+  return strataByTopic;
 }
 
 // universal collector for topic data (including virtual "all")
@@ -2617,27 +2676,31 @@ function getTopicData(inputTypes, hideWellLearned, needShuffle) {
     console.error(`unexpected empty result for screen topic data 'pairs_set'`);
     return [];
   }
-  collectedData = getRawTopicData(settings.getCurrentTopic(), inputTypes);
+  const currentTopicId = settings.getCurrentTopic();
+  if (currentTopicId == GENERAL_TOPIC_ID) {
+    getOrderedTopicIds().forEach(topicId => {
+      collectedData.push(...tagTopicItems(topicId, inputTypes, true));
+    });
+  } else {
+    collectedData = tagTopicItems(currentTopicId, inputTypes, true);
+  }
 
   // special case for 'final' round - try to get data from other completed topics:
   //   iterate over all topics with state != 0, excluding the current one
   //   append to currentData elements of each input type
   if (finalGameForTopic) {
-    for (let topicId in topics) {
-      if (topicId == finalGameForTopic) continue;
-      let state = getTopicState(topicId);
-      if (! state) continue;
-      let topicData = getRawTopicData(topicId, inputTypes);
-      if ( topicData ) {
-          collectedData.push(...topicData);
+    getOrderedTopicIds().forEach(topicId => {
+      if (topicId != finalGameForTopic) {
+        let state = getTopicState(topicId);
+        if (state) collectedData.push(...tagTopicItems(topicId, inputTypes, false));
       }
-    }
+    });
     collectedData = dedupeByTargetVisual(collectedData);
   }
   collectedData.forEach((item, index) => { collectedData[index] = decodeLearnItem(item); });
 
   if ( hideWellLearned != 0 ) {
-    // hide well-learned:
+    // Origin adjustment is applied before this downstream stratified batch selection.
     const candidates = orderByAccuracy(collectedData);
     collectedData = getStratifiedBatch(candidates);
   }
@@ -2648,30 +2711,46 @@ function getTopicData(inputTypes, hideWellLearned, needShuffle) {
 
 // Order currentData list by accuracy rate, assuming entries without stats as most important
 function orderByAccuracy(currentData) {
-  const candidates = currentData
-    .map(item => {
-        const targetStr = itemDisplayText(item); // take target language string
-        const stats = wordStats[targetStr];
+  const strataByTopic = getCompletedTopicStrata();
+  const unseen = [];
+  const scored = [];
 
-        // Calculate accuracy, considering totally new as "-1" (for sorting)
-        const accuracy = (stats && stats.attempts > 0)
-            ? (stats.success / stats.attempts) * 100
-            : -1;
+  currentData.forEach(item => {
+    const targetStr = itemDisplayText(item);
+    const stats = wordStats[targetStr];
+    if (!stats || stats.attempts <= 0) {
+      unseen.push({ item, attempts: 0 });
+      return;
+    }
 
-        return { item, accuracy, attempts: stats ? stats.attempts : 0 };
-    })
-    .sort((a, b) => {
-        // 1. First will appear the candidates with accuracy less than 0 (-1)
-        // 2. The rest are sorted from less to higher success rate
-        if (a.accuracy !== b.accuracy) {
-            return a.accuracy - b.accuracy;
-        }
-        // 3. When the accuracy is the same, take less used candidate
-        return a.attempts - b.attempts;
-    })
-    .map(obj => obj.item); // map back from statistical object to array of strings
+    const accuracy = (stats.success / stats.attempts) * 100;
+    let originAdjustment = 0;
+    const origin = item._origin;
+    if (origin && !origin.isCurrentTopic && strataByTopic.has(origin.topicId)) {
+      const stratum = strataByTopic.get(origin.topicId);
+      if (stratum !== null && accuracy > 40) {
+        const severeErrorFactor = Math.min(1, (accuracy - 40) / 60);
+        const boosts = [8, 4, 0];
+        originAdjustment = boosts[stratum] * severeErrorFactor;
+      }
+    }
 
-  return candidates;
+    scored.push({
+      item,
+      accuracy,
+      effectiveAccuracy: accuracy - originAdjustment,
+      attempts: stats.attempts
+    });
+  });
+
+  unseen.sort((a, b) => a.attempts - b.attempts);
+  scored.sort((a, b) => {
+    if (a.effectiveAccuracy !== b.effectiveAccuracy) {
+      return a.effectiveAccuracy - b.effectiveAccuracy;
+    }
+    return a.attempts - b.attempts;
+  });
+  return [...unseen.map(entry => entry.item), ...scored.map(entry => entry.item)];
 }
 
 // Stratified random extract from candidates using strates of 60%..30%..10%
@@ -2760,6 +2839,7 @@ function setTopicState(topic, state) {
   settings.markAsChanged();
 }
 
+// Get topic completion state (0/1)
 function getTopicState(topic) {
   const topicStates = settings.getTopicsCompletion();
   return Number(topicStates[topic]);
